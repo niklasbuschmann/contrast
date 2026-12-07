@@ -1,16 +1,14 @@
-function toggleColor() {
-  var meta = document.querySelector('meta[name=color-scheme]');
-  var dark = meta.getAttribute('content') == 'light dark' ? matchMedia('(prefers-color-scheme: light)').matches : meta.getAttribute('content') == 'light';
-  meta.setAttribute('content', dark ? 'dark' : 'light');
+function light() {
+  const attribute = document.querySelector('meta[name=color-scheme]').getAttribute('content');
+  return attribute == 'light dark' ? matchMedia('(prefers-color-scheme: light)').matches : attribute == 'light';
 }
 
 function toggle() {
-  if (localStorage.getItem('toggle'))
-    localStorage.removeItem('toggle');
-  else
-    localStorage.setItem('toggle', 1);
-  toggleColor();
+  localStorage.setItem('theme', light() ? 'dark' : 'light');
+  window.onload();
 }
 
-if (localStorage.getItem('toggle'))
-  toggleColor();
+window.onload = () => {
+  (document.querySelector('meta[name=color-scheme]') || {}).content = localStorage.getItem('theme') || 'light dark';
+  (document.querySelector('a[href="javascript:toggle()"]') || {}).innerHTML = `<svg viewBox="0 0 24 24" style="width: 1.25rem; height: 1.25rem; stroke: currentColor; stroke-width: 1.85; fill: none;" aria-hidden="true">${light() ? '<path d="M20.8 14.1A9 9 0 0 1 9.9 3.2a9 9 0 1 0 10.9 10.9Z"/>' : '<circle cx="12" cy="12" r="4.3"/><path d="M12 1.5V4m0 16v2.5M1.5 12H4m16 0h2.5M4.6 4.6l1.8 1.8m11.2 11.2 1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/>'}</svg>`;
+};
