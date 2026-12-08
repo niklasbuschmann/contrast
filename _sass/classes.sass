@@ -41,26 +41,30 @@
   color: gray(100)
   box-shadow: none
 
-.button a, .dark a
-  font-weight: inherit
-  border-radius: 5px
-
 .button a
   background: #46f
   color: #fff
-  padding: .25em 1em
+  padding: .3em 1em
+  font-weight: inherit
+  border-radius: 5px
   &:hover
     background: light(25)
     text-decoration-color: gray(0)
 
-.dark a
-  background: light-dark(gray(22), gray(0))
-  margin: 0
-  padding: .4em .8em
-  &:hover
-    background: light(100)
-    color: light(0)
-    box-shadow: none
+.pagination
+  a
+    margin: 0
+    padding: .2em 0
+    font-size: 1.15rem
+    line-height: 1.35
+  small
+    display: block
+    margin-bottom: .4em
+    color: #69f
+    font-size: .75rem
+    letter-spacing: .12em
+  [rel="prev"]
+    text-align: end
 
 .katex-display
   overflow: auto hidden
