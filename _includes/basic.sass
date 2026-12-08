@@ -1,0 +1,133 @@
+@function gray($a)
+  @return rgba(51%, 53%, 59%, $a)
+
+@function light($a, $b)
+  @return light-dark(hsl(230deg, 18%, $a + 0%), hsl(230deg, 18%, $b + 0%))
+
+body
+  font: calc(0.8rem + 0.2vw)/1.6 "PT Sans", system-ui, sans-serif
+  background: light(100, 16)
+  color: light(6, 100)
+  display: flex
+  flex-direction: column
+  min-height: 100svh
+  margin: 0
+  box-sizing: border-box
+  -webkit-text-size-adjust: 100%
+  > *
+    padding: clamp(1.5em, 4vw, 1.75em) max(1.5em, 42% - 16rem)
+    box-shadow: 0 -1px gray(12%)
+
+body > header, body > footer
+  display: flex
+  flex-wrap: wrap
+  justify-content: space-between
+  align-items: center
+  background: light(21, 17)
+  color: white
+  nav
+    display: flex
+    flex-wrap: wrap
+    gap: 0 2.5em
+    margin: .5em 0
+    svg
+      font-size: 1.1em
+      vertical-align: sub
+
+body > header h1
+  font-size: 1.4em
+  margin: .4em 0
+
+header a, footer a
+  display: inline-block
+
+footer a
+  margin: .75em 0
+
+article, main
+  flex-grow: 1
+
+main header h1, article header h1
+  font-size: 1.75em
+  margin: .2rem 0
+
+h1, h2, h3
+  text-wrap: balance
+
+p
+  text-align: justify
+  hyphens: auto
+
+a
+  color: light-dark(#46f, #38f)
+  transition: .25s
+  box-shadow: 0 2px transparent
+  text-decoration: none
+  body > header &, footer &, nav &
+    font-weight: bold
+  header &, footer &, nav &:not(:hover)
+    color: inherit
+  article &:hover
+    text-decoration: underline solid
+  body > header &:hover, body > footer &:hover
+    box-shadow: 0 2px
+
+hr
+  border: 1px solid gray(25%)
+  border-bottom: none
+  margin: 1.5em 0
+
+blockquote
+  background: #46f1
+  color: light-dark(#006, #eef)
+  border-left: 3px solid #47fa
+  padding: 1px 1.5em
+
+blockquote, figure
+  margin: 1.25em 0
+
+img
+  max-width: 100%
+  height: auto
+  margin: .5em 0
+  border-radius: 4px
+
+li
+  margin: .3em 0
+
+table
+  display: inline-block
+  max-width: 100%
+  overflow-y: auto
+  border-collapse: collapse
+  border-radius: 2px
+
+th, td
+  padding: .5em 1em
+  border: 1px solid gray(25%)
+
+thead, tr:hover
+  background: gray(12%)
+
+pre
+  font-size: .8em
+  background: light(26, 26)
+  color: white
+  border-radius: 5px
+  margin: 1.5em 0
+  padding: .8em 1.2em
+  overflow-x: auto
+
+code:not(pre code)
+  font-size: .9em
+  background: gray(22%)
+  border-radius: 3px
+  margin: 0 .1em
+  padding: .2em .4em
+
+header time, nav time
+  color: gray(100%)
+
+iframe
+  max-width: 100%
+  border: 0

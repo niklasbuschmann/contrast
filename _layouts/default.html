@@ -8,17 +8,17 @@
 <meta name="generator" content="Jekyll v{{ jekyll.version }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 {%- if site.show_minimal -%}
-<link rel="stylesheet" href="{{ "/assets/css/minimal.css" | relative_url }}">
+<link rel="stylesheet" href="{{ "/assets/minimal.css" | relative_url }}">
 {%- elsif site.show_frame -%}
-<link rel="stylesheet" href="{{ "/assets/css/frame.css" | relative_url }}">
+<link rel="stylesheet" href="{{ "/assets/frame.css" | relative_url }}">
 {%- else -%}
-<link rel="stylesheet" href="{{ "/assets/css/index.css" | relative_url }}">
+<link rel="stylesheet" href="{{ "/assets/index.css" | relative_url }}">
 {%- endif -%}
 <link rel="stylesheet" href="{{ "/assets/PT-Sans/index.css" | relative_url }}">
 {%- if site.plugins contains "jekyll-feed" -%}
 <link rel="alternate" href="{{ site.feed.path | default: "/feed.xml" | relative_url }}" type="application/atom+xml" title="{{ site.title }}">
 {%- endif -%}
-<script src="{{ "/assets/js/toggle-color.js" | relative_url }}"></script>
+<script src="{{ "/assets/toggle-color.js" | relative_url }}"></script>
 {%- if page.mathjax or site.mathjax -%}
 <link rel="stylesheet" href="{{ "/assets/katex/katex.min.css" | relative_url }}">
 {% unless site.plugins contains "jektex" %}
