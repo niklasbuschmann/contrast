@@ -63,5 +63,5 @@ Upload an image to the *assets* folder and embed it with `![title](/assets/name.
 
 You can also embed for example from YouTube:
 
-<iframe src="https://www.youtube.com/embed/_C0A5zX-iqM" allowfullscreen></iframe>
+<iframe class="video" src="https://www.youtube.com/embed/_C0A5zX-iqM" allowfullscreen></iframe>
 

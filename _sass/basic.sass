@@ -32,8 +32,8 @@ body > header, body > footer
   color: light(100)
   nav
     display: flex
-    gap: 2.5em
-    margin: .5em 0
+    flex-wrap: wrap
+    gap: .5em 2.5em
     svg
       font-size: 1.1em
       vertical-align: sub
@@ -55,7 +55,7 @@ main header h1, article header h1
   font-size: 1.75em
   margin: .2rem 0
 
-h1, h2
+h1, h2, h3
   text-wrap: balance
 
 p
@@ -134,7 +134,5 @@ header time, nav time
   color: gray(100)
 
 iframe
-  width: 100%
-  height: auto
-  aspect-ratio: 16 / 9
+  max-width: 100%
   border: 0
