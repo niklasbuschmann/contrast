@@ -4,20 +4,16 @@
 @import utils, basic, layout, classes, rouge_github
 
 body
-  background: light(93)
   background: light(93, 16)
   padding: 0 calc(38% - 22rem)
 
 body > *
-  background: light(100)
   background: light(100, 17)
   color: light(0, 100)
-  padding: 1.75em calc(22% - 6rem)
   padding: clamp(1.5em, 4vw, 1.75em) max(1.5em, 22% - 6rem)
   box-shadow: 0 -1px gray(10) inset, 0 0 1em light-dark(gray(10), transparent), 0 0 0 1px light-dark(transparent, light(26))
 
 body > header, body > footer
-  background: light(20)
   background: light(20, 17)
   color: light(100)
 
@@ -25,8 +21,7 @@ body > header, body > footer
 
 @media (min-width: 60em)
   body
-    background: 0 0/cover url({{ site.show_frame | relative_url }})
-    background-attachment: fixed
+    background: url({{ site.show_frame | relative_url }}) 0 0/cover fixed
     color-scheme: only light
     padding: 1em calc(38% - 22rem)
     > :first-child

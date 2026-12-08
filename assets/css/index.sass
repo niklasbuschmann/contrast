@@ -4,6 +4,9 @@
 @import utils, basic, layout, classes, rouge_github
 
 body > *
-  padding: 1.75em calc(42% - 16rem)
   padding: clamp(1.5em, 4vw, 1.75em) max(1.5em, calc(42% - 16rem))
-  box-shadow: 0 1px gray(12), 0 1em 2em -1em rgba(light(16), .05)
+  box-shadow: 0 -1px gray(12)
+
+body > header, body > footer
+  background: light(20, 17)
+  color: light(100)
