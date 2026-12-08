@@ -6,14 +6,14 @@
   {%- for item in site[key] -%}
     {%- assign node = site.pages | where: "name", item.file | first -%}
     {%- assign url = item.url | default: node.url -%}
-    {%- assign title = item.title | default: node.title -%}
+    {%- assign title = item.title | default: node.title | escape -%}
     {%- assign icon = item.icon | default: item.sidebaricon -%}
     <a href="{{ url | relative_url }}" class="{% if url == page.url %}selected{% endif %}">
       <svg aria-hidden="true" width="1em" height="1em"><use xlink:href="{{ "/assets/fontawesome/icons.svg" | relative_url }}#{{ icon }}"></use></svg>
-      <span>{{ title }}</span>
+      <span>{{ title | escape }}</span>
     </a>
   {%- endfor -%}
   {%- endfor -%}
   </nav>
-  <footer>{{ site.description }}</footer>
+  <footer>{{ site.description | escape }}</footer>
 </aside>

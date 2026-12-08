@@ -1,14 +1,33 @@
 ---
 title: "Archive"
 layout: default
+description: A complete list of all blog articles.
 ---
 
-<main>
-  <header><h1>{{ include.title | default: page.title }}</h1></header>
-  <hr>
-  <nav class="smooth">
+<main class="archive">
+  <header>
+    <div>
+      <h1>{{ include.title | default: page.title | escape }}</h1>
+      <p>{{ page.description | escape }}</p>
+    </div>
+    <div>
+      <img src="{{ "/assets/images/library.svg" | relative_url }}" width="300">
+    </div>
+  </header>
+
+  <nav>
+    <hr>
     {% for post in site.posts %}
-    <div><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time><a href="{{ post.url | relative_url }}">{{ post.title }}</a></div>
+      {% assign summary = page.summaries[post.slug] | default: post.description %}
+      {%- assign date_format = site.date_format | default: "%B %d, %Y" -%}
+      <article>
+        <header>
+          <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+          <time datetime="{{ post.date | date: '%F' }}">{{ post.date | date: date_format }}</time>
+        </header>
+        {% if summary %}<span>{{ summary | escape }}</span>{% endif %}
+      </article>
+      <hr>
     {% endfor %}
   </nav>
 </main>

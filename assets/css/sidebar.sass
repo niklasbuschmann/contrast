@@ -1,7 +1,10 @@
 ---
 ---
 
-@import utils
+@function light ($a: 100, $b: false)
+  @if $a and $b
+    @return light-dark(light($a), light($b))
+  @return hsl(230deg, 18%, $a + 0%)
 
 body
   font-size: calc(0.8rem + 0.3vw)

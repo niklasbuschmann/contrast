@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1942" height="809"
+     viewBox="0 0 600 250" role="img" aria-labelledby="title">
+  <title id="title">A library shelf of hardbound books</title>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      #shelf { stroke: #afc0de }
+      #books { filter: brightness(.9) }
+    }
+  </style>
+  <g stroke="#203659" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <g id="books">
+      <rect x="55" y="59" width="42" height="153" rx="5" fill="#408797"/>
+      <path d="M56 75H96M56 82H96M56 189H96M56 196H96" stroke="#fff1d6" stroke-width="2.5"/>
+      <path d="M76 104V149" stroke="#fff1d6"/>
+      <rect x="98" y="29" width="58" height="183" rx="6" fill="#263e6a"/>
+      <g stroke="#edc37c" stroke-width="2.6">
+        <path d="M104 46H150M104 53H150M104 189H150M104 196H150"/>
+        <path d="M114 76H140M118 84H136"/>
+        <path d="M127 121L135 134L127 147L119 134Z" fill="#edc37c"/>
+      </g>
+      <rect x="157" y="48" width="28" height="164" rx="4" fill="#f3d09a"/>
+      <path d="M158 66H184M158 181H184M158 188H184M171 86V119" stroke-width="2.5"/>
+      <rect x="186" y="74" width="48" height="138" rx="5" fill="#9abbd8"/>
+      <path d="M187 89H233M187 121H233M187 193H233"/>
+      <path d="M199 101H221M202 109H218" stroke-width="2.5"/>
+      <g transform="translate(228 55) rotate(-17)">
+        <rect width="43" height="164" rx="5" fill="#6c73a8"/>
+        <path d="M3 16H40M3 23H40M3 142H40M3 149H40M21.5 46V91" stroke="#fff6e2" stroke-width="2.5"/>
+      </g>
+      <path d="M543 170H365Q344 170 344 191Q344 212 365 212H543Z" fill="#275b76"/>
+      <path d="M542 177H368Q354 177 354 191Q354 205 368 205H542Q532 192 542 177Z" fill="#fff5dd" stroke-width="2.5"/>
+      <path d="M383 187H535M417 195H535" stroke="#9e9c94" stroke-width="2"/>
+      <path d="M367 131H514Q532 131 532 150Q532 169 514 169H367Z" fill="#d58c43"/>
+      <path d="M368 138H511Q522 138 522 150Q522 162 511 162H368Q377 150 368 138Z" fill="#fff5dd" stroke-width="2.5"/>
+      <path d="M375 148H497M375 155H449" stroke="#9e9c94" stroke-width="2"/>
+      <path d="M480 138H498V181L489 173L480 181Z" fill="#5b70ae" stroke-width="2.5"/>
+    </g>
+    <path id="shelf" d="M25 214H575" stroke-width="5"/>
+  </g>
+</svg>

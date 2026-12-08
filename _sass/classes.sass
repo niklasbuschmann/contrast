@@ -1,11 +1,39 @@
-.nowrap
-  flex-wrap: nowrap
-
 .smooth
   -webkit-font-smoothing: antialiased
 
+.archive
+  header
+    display: flex
+    justify-content: space-between
+    align-items: center
+    flex-wrap: wrap
+    div
+      max-width: 50%
+      min-width: 12em
+  > header
+    margin: 1.5em 0
+  h1
+    font: 500 3em/1.1 Georgia, serif
+    margin-top: -.5em
+    letter-spacing: -.05em
+  a
+    font-size: 1.4em
+    margin: .2em 0
+  hr
+    margin: 1em 0
+  time
+    font-size: .9em
+
+.archive nav::before
+  display: block
+  background: $link
+  content: ""
+  width: 3em
+  height: 3px
+  margin-bottom: -1.1em
+
 .full
-  font-size: 1.5em
+  font-size: 1.6em
   width: 100%
   margin: .1em 0 .7em
 

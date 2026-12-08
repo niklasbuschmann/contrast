@@ -15,7 +15,7 @@
 
 {%- if site.footer -%}
 <footer class="hover">
-  <div>{{ site.description }}</div>
+  <div>{{ site.description  | escape }}</div>
   {% include menu.html menu=site.footer %}
 </footer>
 {%- endif -%}
