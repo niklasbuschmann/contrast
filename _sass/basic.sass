@@ -18,7 +18,7 @@ body
   color: light(6, 100)
   display: flex
   flex-direction: column
-  min-height: 100vh
+  min-height: 100svh
   margin: 0
   box-sizing: border-box
   -webkit-text-size-adjust: 100%
@@ -31,9 +31,9 @@ body > header, body > footer
   background: light(20, 17)
   color: light(100)
   nav
-    margin: .5em -1.3em
-    a
-      margin: 0 1.3em
+    display: flex
+    gap: 2.5em
+    margin: .5em 0
     svg
       font-size: 1.1em
       vertical-align: sub
@@ -55,8 +55,12 @@ main header h1, article header h1
   font-size: 1.75em
   margin: .2rem 0
 
+h1, h2
+  text-wrap: balance
+
 p
   text-align: justify
+  hyphens: auto
 
 a
   color: $link
@@ -87,9 +91,10 @@ blockquote, figure
   margin: 1.25em 0
 
 img
+  max-width: 100%
+  height: auto
   margin: .5em 0
   border-radius: 4px
-  max-width: 100%
 
 li
   margin: .3em 0
