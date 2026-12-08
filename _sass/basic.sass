@@ -36,20 +36,21 @@ body > header, body > footer
       font-size: 1.1em
       vertical-align: sub
 
+body > header h1
+  font-size: 1.4em
+
 header a, footer a
   display: inline-block
 
 footer a
   margin: .75em 0
 
-header h1
-  font-size: 1.75em
-  margin: 0
-  body > &
-    font-size: 1.35em
-
 article, main
   flex-grow: 1
+
+main header h1, article header h1
+  font-size: 1.75em
+  margin: .2rem 0
 
 p
   text-align: justify
@@ -59,7 +60,7 @@ a
   transition: .25s
   box-shadow: 0 2px transparent
   text-decoration-color: transparent
-  header &, footer &, nav &
+  body > header &, footer &, nav &
     font-weight: bold
   header &, footer &, nav &:not(:hover)
     color: inherit
