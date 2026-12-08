@@ -61,6 +61,7 @@ Upload an image to the *assets* folder and embed it with `![title](/assets/name.
 
 ## Embedded content
 
-You can also embed a lot of stuff, for example from YouTube, using the `embed.html` include.
+You can also embed for example from YouTube:
 
-{% include embed.html url="https://www.youtube.com/embed/_C0A5zX-iqM" %}
+<iframe src="https://www.youtube.com/embed/_C0A5zX-iqM" allowfullscreen></iframe>
+
