@@ -18,8 +18,7 @@
 {%- if site.plugins contains "jekyll-feed" -%}
 <link rel="alternate" href="{{ site.feed.path | default: "/feed.xml" | relative_url }}" type="application/atom+xml" title="{{ site.title }}">
 {%- endif -%}
-<script type="module" src="{{ "/assets/toggle-color.js" | relative_url }}"></script>
-<script type="module" src="{{ "/assets/search.js" | relative_url }}"></script>
+<script type="module" src="{{ "/assets/utils.js" | relative_url }}"></script>
 {%- if page.mathjax or site.mathjax -%}
 <link rel="stylesheet" href="{{ "/assets/katex/katex.min.css" | relative_url }}">
 {% unless site.plugins contains "jektex" %}
