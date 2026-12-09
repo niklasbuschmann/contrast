@@ -5,17 +5,15 @@ body
 
 .hero
   margin: .5em 0 -.5em
-  h1
-    font: 500 2em/1.1 Georgia, serif
-    letter-spacing: -.02em
-  & + hr::before
-    display: block
-    position: absolute
-    background: #46f
-    content: ""
-    width: 3em
-    height: 3px
-    margin-top: -2px
+
+.hero + hr::before
+  display: block
+  position: absolute
+  background: #46f
+  content: ""
+  width: 3em
+  height: 3px
+  margin-top: -2px
 
 header.hero, .archive header
   display: flex
@@ -80,6 +78,7 @@ header.hero, .archive header
     padding: .8em 2em
     border-bottom: 1px solid gray(20%)
     transition: .2s
+    overflow: auto
     &:last-of-type
       border-bottom: none
     &:hover
