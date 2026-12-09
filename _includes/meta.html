@@ -1,7 +1,7 @@
 {% if include.post.hero %}
 <header class="hero">
   <div>
-    <h1 class="serif">{{ include.post.title | escape }}</h1>
+    <h1>{{ include.post.title | escape }}</h1>
     <p>{{ include.post.description | escape }}</p>
   </div>
   <div><img src="{{ include.post.hero | relative_url }}" width="300"></div>

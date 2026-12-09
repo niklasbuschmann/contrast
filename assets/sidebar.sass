@@ -10,19 +10,17 @@ body
   font-size: calc(0.8rem + 0.3vw)
   padding: 0 0 0 18em
   background: light(100, 17)
-
-body > header, body > footer
-  display: none
-
-body > *
-  margin: 0
-  padding: 2em 6em
-  max-width: 50em
-  box-shadow: none
+  > header, > footer
+    display: none
+  > *
+    margin: 0
+    padding: 2em 6em
+    max-width: 50em
+    box-shadow: none
 
 aside
-  display: flex!important
-  flex-direction: column
+  display: grid!important
+  grid-template-rows: 1fr auto
   position: fixed
   width: 18em
   padding: 2em 0
@@ -34,8 +32,6 @@ aside
   border-right: 1px solid light(22)
 
 aside nav
-  margin: 0
-  flex-grow: 1
   a
     display: block
     font-weight: inherit
