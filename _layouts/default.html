@@ -35,9 +35,7 @@
 {%- if site.show_sidebar %}{% include sidebar.html %}{% endif %}
 
 <header class="hover">
-  {% unless site.show_minimal and site.navigation and site.external %}
-    <h1 {% if site.navigation and site.external %}class="full"{% endif %}><a href="{{ "/" | relative_url }}">{{ site.title | escape }}</a></h1>
-  {% endunless %}
+  <h1 {% if site.navigation and site.external %}class="full"{% endif %}><a href="{{ "/" | relative_url }}">{{ site.title | escape }}</a></h1>
   {% include menu.html menu=site.navigation %}
   {% include menu.html menu=site.external %}
 </header>
