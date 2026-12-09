@@ -4,26 +4,17 @@
 {% include basic.sass %}
 {% include classes.sass %}
 
-body
-  background: light(93, 16)
-  padding: 0 calc(38% - 22rem)
-
 body > *
   background: light(100, 17)
-  color: light(0, 100)
   padding: clamp(1.5em, 4vw, 1.75em) max(1.5em, 22% - 6rem)
   box-shadow: 0 -1px light-dark(gray(10%), gray(0)) inset, 0 0 1em light-dark(gray(10%), gray(0)), 0 0 0 1px light(93, 26)
 
-{% if site.show_frame contains "." %}
-
 @media (min-width: 60em)
   body
-    background: url({{ site.show_frame | relative_url }}) 0 0/cover fixed
-    color-scheme: only light
-    padding: 1em calc(38% - 22rem)
+    background: light(90, 16)
+    padding: 2em calc(38% - 22rem)
     > :first-child
-      border-radius: 4px 4px 0 0
+      border-radius: 6px 6px 0 0
     > :last-child
-      border-radius: 0 0 4px 4px
+      border-radius: 0 0 6px 6px
 
-{% endif %}
