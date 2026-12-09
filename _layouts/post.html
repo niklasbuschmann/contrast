@@ -16,8 +16,8 @@ layout: default
 {% unless site.footer %}
 {% if page.next.url or page.previous.url %}
   <footer class="pagination">
-  {% if page.next.url %}<a rel="next" href="{{ page.next.url | relative_url }}"><small>NEXT POST</small>{{ page.next.title | escape }}</a>{% endif %}
   {% if page.previous.url %}<a rel="prev" href="{{ page.previous.url | relative_url }}"><small>PREVIOUS POST</small>{{ page.previous.title | escape }}</a>{% endif %}
+  {% if page.next.url %}<a rel="next" href="{{ page.next.url | relative_url }}"><small>NEXT POST</small>{{ page.next.title | escape }}</a>{% endif %}
   </footer>
 {% endif %}
 {% endunless %}
