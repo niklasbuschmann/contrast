@@ -17,18 +17,18 @@ document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('a[href="javascript:search()"]').forEach(element => element.innerHTML = search_icon);
   fetch(dialog.dataset.searchUrl)
   .then(response => response.json())
-  .then(posts => posts.map(({title, content, url, tags, categories}) => ({
-    title, content, url, text: [title, content].concat(categories || []).concat(tags || []).join(' ').toLowerCase()
+  .then(posts => posts.map(post => ({
+    ...post, text: [post.title, post.content].concat(post.categories || []).concat(post.tags || []).join(' ').toLowerCase()
   })))
   .then(posts => {
     $('dialog input').oninput =  () => {
       const term = $('dialog input').value.toLowerCase().trim();
       $('dialog main div').innerHTML = posts.filter(post => post.text.includes(term))
-        .map(({title, content, url}) => {
+        .map(({title, content, url, date}) => {
           const start = Math.max(0, Math.min(content.toLowerCase().indexOf(term)) - 60);
-          const excerpt = content.slice(start, start + 200);
+          const excerpt = content.slice(start, start + 340);
           const mark = text => term ? text.replace(new RegExp(RegExp.escape(term), 'gi'), '<mark>$&</mark>') : text;
-          return `<article class="result" onclick="window.location.href = '${url}'"><h3>${mark(title)}</h3><p>... ${mark(excerpt)} ...</p></article>`;
+          return `<article onclick="window.location.href = '${url}'"><header><a>${mark(title)}</a><time datetime="${date}">${new Date(date).toLocaleDateString('en-US', {month: 'short', year: 'numeric'})}</time></header><div>${mark(excerpt)}</div></article>`;
         })
         .join('');
     };

@@ -55,22 +55,36 @@ header.hero, .archive header
     text-decoration: none
 
 .search
-  width: 100%
-  font-size: 1.2em
-  line-height: 2em
-  margin: 1em 0
-  padding: .25em .5em
-  border: 2px solid #46f
-  border-radius: 6px
-  outline: none
-
-.result
-  padding: .2em 1em
-  border-radius: 6px
-
-.result:hover
-  background: gray(10%)
-  cursor: pointer
+  width: min(54em, 100% - 1.5em)
+  header
+    display: flex
+    align-items: center
+    justify-content: space-between
+  > header
+    margin: 0 2em
+    padding-bottom: .8em
+    border-bottom: 2px solid #57f
+  a
+    font-size: 1.2em
+    font-weight: bold
+    text-decoration: none!important
+  input
+    width: 100%
+    background: inherit
+    font: inherit
+    padding: 0 1em
+    border: none
+    border-radius: 6px
+    outline: none
+  article
+    padding: .8em 2em
+    border-bottom: 1px solid gray(20%)
+    transition: .2s
+    &:last-of-type
+      border-bottom: none
+    &:hover
+      background: gray(10%)
+      cursor: pointer
 
 .pagination
   a
