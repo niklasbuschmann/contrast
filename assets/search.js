@@ -18,6 +18,7 @@ document.addEventListener('DOMContentLoaded', () => fetch($('dialog').dataset.se
   .then(posts => posts.map(post => ({
     title: post.title,
     content: post.content,
+    url: post.url,
     text: [post.title, post.content].concat(post.categories || []).concat(post.tags || []).join(' ').toLowerCase()
   })))
   .then(posts => {
