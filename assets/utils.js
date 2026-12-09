@@ -27,7 +27,7 @@ document.addEventListener('DOMContentLoaded', () => {
         .map(({title, content, url}) => {
           const start = Math.max(0, Math.min(content.toLowerCase().indexOf(term)) - 60);
           const excerpt = content.slice(start, start + 200).replace(term, `<mark>${term}</mark>`)
-          return `<article class="result" onclick="window.location.href = '${url}'"><h3>${title}</h3><p>[...] ${excerpt} [...]</p></article>`;
+          return `<article class="result" onclick="window.location.href = '${url}'"><h3>${title}</h3><p>... ${excerpt} ...</p></article>`;
         })
         .join('');
     };
