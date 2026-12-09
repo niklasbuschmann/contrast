@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250"
+     viewBox="0 0 600 250" role="img" aria-labelledby="title">
+  <title id="title">A typewriter and a steaming mug on two books</title>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      #desk { stroke: #afc0de }
+      #objects { filter: brightness(.9) }
+      #lever { stroke: #9abbd8 }
+      #feet { fill: #849bb8 }
+    }
+  </style>
+  <defs>
+    <rect id="key" width="14" height="9" rx="3" fill="#fff5dd" stroke="none"/>
+    <g id="row">
+      <use href="#key"/>
+      <use href="#key" x="21"/>
+      <use href="#key" x="42"/>
+      <use href="#key" x="63"/>
+      <use href="#key" x="84"/>
+      <use href="#key" x="105"/>
+      <use href="#key" x="126"/>
+      <use href="#key" x="147"/>
+    </g>
+  </defs>
+  <g stroke="#203659" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <g id="objects">
+      <!-- Paper and carriage -->
+      <path d="M122 99V22H246L267 43V99Z" fill="#fff5dd"/>
+      <path d="M246 22V43H267Z" fill="#f3d09a"/>
+      <path d="M143 45H202M143 58H245M143 71H222" stroke="#66758c" stroke-width="3"/>
+      <path id="lever" d="M65 94H324M93 93V68H51" fill="none" stroke-width="5"/>
+      <rect x="45" y="63" width="27" height="10" rx="4" fill="#edc37c"/>
+      <rect x="55" y="84" width="18" height="21" rx="4" fill="#275b76"/>
+      <rect x="316" y="84" width="18" height="21" rx="4" fill="#275b76"/>
+      <rect x="84" y="85" width="221" height="19" rx="6" fill="#263e6a"/>
+      <path d="M112 92H277" stroke="#9abbd8" stroke-width="3"/>
+      <path d="M183 85L194 96L206 85" fill="none" stroke="#edc37c"/>
+
+      <!-- Typewriter -->
+      <path id="feet" d="M89 201H113V212H89ZM276 201H300V212H276Z" fill="#203659"/>
+      <rect x="66" y="179" width="257" height="26" rx="8" fill="#275b76"/>
+      <path d="M102 101H287Q299 101 301 113L323 184Q325 195 314 195H75Q64 195 66 184L88 113Q90 101 102 101Z" fill="#408797"/>
+      <path d="M97 132H292L307 185H82Z" fill="#203659"/>
+      <path d="M165 116H179M210 116H224" stroke="#fff1d6" stroke-width="2.5"/>
+      <path d="M194.5 106L201 116L194.5 126L188 116Z" fill="#edc37c" stroke-width="2"/>
+      <use href="#row" x="103.5" y="138"/>
+      <use href="#key" x="271.5" y="138"/>
+      <use href="#row" x="114" y="154"/>
+      <rect x="99" y="170" width="25" height="9" rx="3" fill="#edc37c" stroke="none"/>
+      <rect x="132" y="170" width="125" height="9" rx="3" fill="#fff5dd" stroke="none"/>
+      <rect x="265" y="170" width="25" height="9" rx="3" fill="#edc37c" stroke="none"/>
+
+      <!-- Books -->
+      <path d="M544 181H378Q362 181 362 197Q362 212 378 212H544Z" fill="#263e6a"/>
+      <path d="M543 187H379Q370 187 370 197Q370 206 379 206H543Q537 197 543 187Z" fill="#fff5dd" stroke-width="2.5"/>
+      <path d="M392 197H537" stroke="#9e9c94" stroke-width="2"/>
+      <path d="M376 150H519Q535 150 535 166Q535 181 519 181H376Z" fill="#6c73a8"/>
+      <path d="M377 156H517Q527 156 527 166Q527 175 517 175H377Q383 166 377 156Z" fill="#fff5dd" stroke-width="2.5"/>
+      <path d="M383 166H507" stroke="#9e9c94" stroke-width="2"/>
+      <path d="M402 156H419V192L410.5 185L402 192Z" fill="#9abbd8" stroke-width="2.5"/>
+
+      <!-- Mug -->
+      <path d="M477 91H488C520 91 518 134 477 134M477 101H488C505 101 502 123 477 124" fill="#edc37c" fill-rule="evenodd"/>
+      <path d="M404 81H480V125Q480 150 458 150H426Q404 150 404 125Z" fill="#d58c43"/>
+      <rect x="401" y="78" width="82" height="9" rx="4" fill="#f3d09a"/>
+      <path d="M415 98V121" stroke="#f3d09a"/>
+      <path d="M432 64C419 51 444 47 432 30M451 64C440 55 461 48 452 39" fill="none" stroke="#849bb8" stroke-width="4"/>
+    </g>
+    <path id="desk" d="M25 214H575" stroke-width="5"/>
+  </g>
+</svg>

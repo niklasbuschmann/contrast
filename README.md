@@ -2,6 +2,8 @@
 title: "About"
 permalink: "/about/"
 layout: page
+description: A simple and elegant Jekyll theme.
+hero: "/assets/about.svg"
 ---
 
 ## Github Pages
