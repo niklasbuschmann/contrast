@@ -26,8 +26,8 @@ document.addEventListener('DOMContentLoaded', () => {
       $('dialog main div').innerHTML = posts.filter(post => post.text.includes(term))
         .map(({title, content, url}) => {
           const start = Math.max(0, Math.min(content.toLowerCase().indexOf(term)) - 60);
-          const excerpt = content.slice(start, start + 200).replace(term, `<mark>${term}</mark>`)
-          return `<article class="result" onclick="window.location.href = '${url}'"><h3>${title}</h3><p>... ${excerpt} ...</p></article>`;
+          const excerpt = content.slice(start, start + 200);
+          return `<article class="result" onclick="window.location.href = '${url}'"><h3>${title.replace(term, `<mark>${term}</mark>`)}</h3><p>... ${excerpt.replace(term, `<mark>${term}</mark>`)} ...</p></article>`;
         })
         .join('');
     };
