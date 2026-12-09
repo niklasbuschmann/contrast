@@ -13,12 +13,13 @@ show_minimal: false             # use minimalistic header and footer
 
 # Menu                          # for available icons see https://fontawesome.com/v5/icons/
 
-navigation:                     # accepts {file, title, url, icon, sidebaricon}
+navigation:                     # accepts {file, title, url, icon}
   - {file: "archive.html", sidebaricon: home}
   - {file: "README.md", sidebaricon: address-card}
 
-external:                       # accepts {file, title, url, icon, sidebaricon}
+external:                       # accepts {file, title, url, icon}
   - {title: "", url: "javascript:toggle()"}
+  - {title: "", url: "javascript:search()"}
   - {title: Github, icon: github, url: "https://github.com/niklasbuschmann/contrast"}
   - {title: Subscribe, icon: rss, url: "/feed.xml"}
 

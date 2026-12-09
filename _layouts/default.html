@@ -19,6 +19,7 @@
 <link rel="alternate" href="{{ site.feed.path | default: "/feed.xml" | relative_url }}" type="application/atom+xml" title="{{ site.title }}">
 {%- endif -%}
 <script src="{{ "/assets/toggle-color.js" | relative_url }}"></script>
+<script defer src="{{ "/assets/search.js" | relative_url }}"></script>
 {%- if page.mathjax or site.mathjax -%}
 <link rel="stylesheet" href="{{ "/assets/katex/katex.min.css" | relative_url }}">
 {% unless site.plugins contains "jektex" %}
@@ -32,13 +33,19 @@
 {%- if site.comments.isso_domain and page.layout == "post" -%}
 <script data-isso="http://{{ site.comments.isso_domain }}" src="//{{ site.comments.isso_domain }}/js/embed.min.js"></script>
 {%- endif -%}
-{%- if site.show_sidebar %}{% include sidebar.html %}{% endif %}
 
 <header class="hover">
   <h1 {% if site.navigation and site.external %}class="full"{% endif %}><a href="{{ "/" | relative_url }}">{{ site.title | escape }}</a></h1>
   {% include menu.html menu=site.navigation %}
   {% include menu.html menu=site.external %}
 </header>
+
+<dialog data-search-url="{{ "/search.json" | relative_url }}">
+  <main style="width: 50%; height: 80%">
+    <input class="search" type="search" placeholder="Search" autofocus>
+    <div aria-label="Search results"></div>
+  </main>
+</dialog>
 
 {{ content }}
 

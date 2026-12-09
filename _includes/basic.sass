@@ -129,21 +129,17 @@ iframe
 
 dialog
   background: transparent
-  backdrop-filter: blur(1em)
+  backdrop-filter: blur(6px)
   position: fixed
   width: 100vw
   height: 100vh
+  max-width: 100vw
+  max-height: 100vh
   border: none
   padding: 0
   main
-    background: light(100, 16)
-    border-radius: 1em
-    box-shadow: 0 0 4em #0004
+    background: light-dark(hsla(230, 0%, 100%, 96%), hsla(230, 18%, 17%, 96%))
     margin: 2em auto
     padding: 2em 5em
-  input
-    font-size: 1.6em
-    line-height: 2em
-    width: 100%
-    border: 1px solid #46f
-    border-radius: 6px
+    border-radius: 10px
+    box-shadow: 0 0 4em #0002

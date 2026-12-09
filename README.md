@@ -17,6 +17,7 @@ Just fork this [repository](https://github.com/niklasbuschmann/contrast) to `you
  - no external ressources
  - optional sidebar
  - archive page
+ - search posts by title, tags, categories, and content
  - syntax highlighting
  - supports comments via [disqus](https://disqus.com/) or [isso](http://posativ.org/isso/)
 
@@ -46,19 +47,19 @@ date_format: "%B %d, %Y"
 
 # Layout
 
-show_frame: true                # display a grey frame on large screens
-show_sidebar: false             # show a sidebar instead of the usual header
-show_minimal: false             # remove all clutter
+show_frame: false               # display a grey frame on larger screens
+show_minimal: false             # use minimalistic header and footer
 
 # Menu                          # for available icons see https://fontawesome.com/v5/icons/
 
-navigation:                     # accepts {file, title, url, icon, sidebaricon}
+navigation:                     # accepts {file, title, url, icon}
   - {file: "archive.html", sidebaricon: home}
   - {file: "README.md", sidebaricon: address-card}
 
-external:                       # accepts {file, title, url, icon, sidebaricon}
-  - {title: Mail, icon: envelope, url: "mailto:author@example.com"}
-  - {title: Github, icon: github, url: "https://github.com/"}
+external:                       # accepts {file, title, url, icon}
+  - {title: "", url: "javascript:toggle()"}
+  - {title: "", url: "javascript:search()"}
+  - {title: Github, icon: github, url: "https://github.com/niklasbuschmann/contrast"}
   - {title: Subscribe, icon: rss, url: "/feed.xml"}
 
 comments:
@@ -82,7 +83,3 @@ Contrast comes preinstalled with a leightweight alternative to MathJax called [K
 ![screenshot](https://github.com/user-attachments/assets/8f0ef4bc-f079-495e-8c31-5867b8ccd25c)
 
 ![screenshot](https://github.com/user-attachments/assets/e5e6d189-3251-41f4-baba-ff42be65f666)
-
-![screenshot](https://github.com/user-attachments/assets/d31879ae-7113-42be-b580-1e96a2aedd29)
-
-![screenshot](https://github.com/user-attachments/assets/d524ce47-8d8c-473e-afc6-79b34fae63e8)
