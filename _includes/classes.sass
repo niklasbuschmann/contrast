@@ -1,36 +1,36 @@
 .smooth
   -webkit-font-smoothing: antialiased
 
-.serif
-  font: 500 2.5em/1.1 Georgia, serif
-  letter-spacing: -.05em
+.hero
+  margin: 1.5em 0
+  h1
+    font: 500 2.5em/1.1 Georgia, serif
+    letter-spacing: -.02em
+  div
+    max-width: 50%
+    min-width: 12em
+  & + hr::before
+    display: block
+    position: absolute
+    background: #46f
+    content: ""
+    width: 3em
+    height: 3px
+    margin-top: -2px
+
+header.hero, .archive header
+  display: flex
+  justify-content: space-between
+  align-items: center
+  flex-wrap: wrap
 
 .archive
-  header
-    display: flex
-    justify-content: space-between
-    align-items: center
-    flex-wrap: wrap
-    div
-      max-width: 50%
-      min-width: 12em
-  > header
-    margin: 1.5em 0
   a
     font-size: 1.3em
     margin: .2em 0
   hr
     margin: 1em 0
-  time
-    font-size: .9em
 
-.archive nav::before
-  display: block
-  background: #46f
-  content: ""
-  width: 3em
-  height: 3px
-  margin-bottom: -1.1em
 
 .full
   font-size: 1.6em

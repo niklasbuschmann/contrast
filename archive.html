@@ -2,32 +2,23 @@
 title: "Archive"
 layout: default
 description: A complete list of all blog articles.
+hero: "/assets/library.svg"
 ---
 
-<main class="archive">
-  <header>
-    <div>
-      <h1 class="serif">{{ include.title | default: page.title | escape }}</h1>
-      <p>{{ page.description | escape }}</p>
-    </div>
-    <div>
-      <img src="{{ "/assets/library.svg" | relative_url }}" width="300">
-    </div>
-  </header>
-
-  <nav>
-    <hr>
-    {% for post in site.posts %}
-      {% assign summary = page.summaries[post.slug] | default: post.description %}
+<main>
+  {% include meta.html post=page %}
+  <hr>
+  <nav class="archive">
+  {% for post in site.posts %}
+  <article>
+    <header>
+      <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
       {%- assign date_format = site.date_format | default: "%B %d, %Y" -%}
-      <article>
-        <header>
-          <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
-          <time datetime="{{ post.date | date: '%F' }}">{{ post.date | date: date_format }}</time>
-        </header>
-        {% if summary %}<span>{{ summary | escape }}</span>{% endif %}
-      </article>
-      <hr>
-    {% endfor %}
+      <time datetime="{{ post.date | date: '%F' }}">{{ post.date | date: date_format }}</time>
+    </header>
+    {% if post.description %}<span>{{ post.description | escape }}</span>{% endif %}
+  </article>
+  <hr>
+  {% endfor %}
   </nav>
 </main>
