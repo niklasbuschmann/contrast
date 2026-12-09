@@ -6,7 +6,6 @@ const excerpt = (content, terms) => {
   const end = start + 200;
   return (start ? '…' : '') + content.slice(start, end) + (content.length > end ? '…' : '');
 };
-const search = () => $('dialog').showModal();
 
 const search_svg = `<svg aria-hidden="true" focusable="false" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
   <circle cx="10" cy="10" r="7"></circle>
@@ -32,3 +31,5 @@ document.addEventListener('DOMContentLoaded', () => fetch($('dialog').dataset.se
     $('dialog').onclick = () => $('dialog').close();
     $('dialog main').onclick = event => event.stopPropagation();
 }));
+
+window.search = () => $('dialog').showModal();
