@@ -7,15 +7,10 @@ hero: "/assets/library.svg"
 
 <main>
   {% include meta.html post=page %}
-  <hr>
   <nav class="archive">
   {% for post in site.posts %}
   <article>
-    <header>
-      <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
-      {%- assign date_format = site.date_format | default: "%B %d, %Y" -%}
-      <time datetime="{{ post.date | date: '%F' }}">{{ post.date | date: date_format }}</time>
-    </header>
+    {% include meta.html post=post %}
     {% if post.description %}<span>{{ post.description | escape }}</span>{% endif %}
   </article>
   <hr>
