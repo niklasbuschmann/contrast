@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded', () => {
         .join('');
     };
     dialog.onclick = () => dialog.close();
-    dialog.firstChild.onclick = event => event.stopPropagation();
+    dialog.firstElementChild.onclick = event => event.stopPropagation();
   });
 });
 
