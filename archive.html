@@ -17,7 +17,7 @@ hero: "/assets/library.svg"
     </header>
     {% if post.description %}<span>{{ post.description | escape }}</span>{% endif %}
   </article>
-  <hr>
+  {% unless forloop.last %}<hr>{% endunless %}
   {% endfor %}
   </nav>
 </main>
