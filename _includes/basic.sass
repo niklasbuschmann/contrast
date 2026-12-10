@@ -37,12 +37,6 @@ body > header h1
   font-size: 1.4em
   margin: .4em 0
 
-header a, footer a
-  display: inline-block
-
-footer a
-  margin: .75em 0
-
 article, main
   flex-grow: 1
   h1
@@ -67,6 +61,8 @@ a
     text-decoration: underline solid
   body > header &:hover, body > footer &:hover
     box-shadow: 0 2px
+  footer &
+    margin: .5em 0
 
 hr
   border: 1px solid gray(25%)
