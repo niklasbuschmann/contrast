@@ -9,9 +9,6 @@ const color_icon = `<svg viewBox="0 0 24 24" style="width: 1.25rem; height: 1.25
 
 const $ = x => document.querySelector(x);
 
-const meta = $('meta[name=color-scheme]');
-const dialog = $('dialog');
-
 document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('a[href="javascript:toggle()"]').forEach(element => element.innerHTML = color_icon);
   document.querySelectorAll('a[href="javascript:search()"]').forEach(element => element.innerHTML = search_icon);
@@ -32,18 +29,18 @@ document.addEventListener('DOMContentLoaded', () => {
         })
         .join('');
     };
-    dialog.onclick = () => dialog.close();
-    dialog.firstElementChild.onclick = event => event.stopPropagation();
+    $('dialog').onclick = () => $('dialog').close();
+    $('dialog').firstElementChild.onclick = event => event.stopPropagation();
   });
 });
 
-meta.content = localStorage.getItem('theme') || 'light dark';
+document.body.style.colorScheme = localStorage.getItem('theme') || 'light dark';
 
 window.search = () => {
-  dialog.showModal();
+  $('dialog').showModal();
 };
 window.toggle = () => {
-  const light = meta.getAttribute('content') == 'light dark' ? matchMedia('(prefers-color-scheme: light)').matches : meta.getAttribute('content') == 'light';
+  const light = document.body.style.colorScheme == 'light dark' ? matchMedia('(prefers-color-scheme: light)').matches : document.body.style.colorScheme == 'light';
   localStorage.setItem('theme', light ? 'dark' : 'light');
-  meta.content = light ? 'dark' : 'light';
+  document.body.style.colorScheme = light ? 'dark' : 'light';
 };
