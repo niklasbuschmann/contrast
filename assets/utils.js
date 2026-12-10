@@ -12,7 +12,7 @@ const $ = x => document.querySelector(x);
 document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('a[href="javascript:toggle()"]').forEach(element => element.innerHTML = color_icon);
   document.querySelectorAll('a[href="javascript:search()"]').forEach(element => element.innerHTML = search_icon);
-  fetch(dialog.dataset.searchUrl)
+  fetch($('dialog').dataset.searchUrl)
   .then(response => response.json())
   .then(posts => posts.map(post => ({
     ...post, text: [post.title, post.content].concat(post.categories || []).concat(post.tags || []).join(' ').toLowerCase()
