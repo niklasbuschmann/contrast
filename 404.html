@@ -1,10 +1,86 @@
 ---
+layout: default
 permalink: /404.html
 title: "404: Page not found"
-layout: default
 sitemap: false
 ---
 
-<article>
-  <h1>Error: Page not found.</h1>
-</article>
+<style>
+  .not-found {
+    display: grid;
+    place-items: center;
+  }
+  .not-found-inner {
+    display: flex;
+    align-items: center;
+    gap: clamp(2rem, 5vw, 4rem);
+    flex-wrap: wrap;
+  }
+  .not-found-cover {
+    box-sizing: border-box;
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: clamp(9rem, 19vw, 13rem);
+    aspect-ratio: 4 / 5;
+    padding: clamp(1.2rem, 2vw, 1.8rem) .6rem;
+    background: linear-gradient(90deg, #112336, #365168 .4rem, #1d344c .65rem);
+    border: 1px solid #536578;
+    border-radius: 2px 6px 6px 2px;
+    box-shadow: 2px 2px #dfd4b8, 3px 4px #676a66;
+  }
+  .not-found-cover::before {
+    content: "";
+    position: absolute;
+    inset: .6rem .5rem .6rem .9rem;
+    border: 1px solid #a68e60;
+  }
+  .not-found-compass {
+    position: relative;
+    width: 34%;
+    aspect-ratio: 1;
+    border: 1px solid #b49b6a;
+    border-radius: 50%;
+  }
+  .not-found-compass::before, .not-found-compass::after {
+    content: "";
+    position: absolute;
+    inset: -14%;
+    background: repeating-conic-gradient(#f2d89d 0 45deg, #b9975f 45deg 90deg);
+    clip-path: polygon(50% 0, 57% 43%, 100% 50%, 57% 57%, 50% 100%, 43% 57%, 0 50%, 43% 43%);
+  }
+  .not-found-compass::before {
+    inset: 5%;
+    transform: rotate(45deg);
+  }
+  .not-found h1 {
+    display: flex;
+    align-items: baseline;
+    gap: .3em;
+    margin: 0;
+    font: normal clamp(1.95rem, 4vw, 3rem)/1.08 Georgia, serif;
+    letter-spacing: -.035em;
+  }
+  .not-found p {
+    margin: .85rem 0 1.25rem;
+    color: light-dark(#525b6a, #c0c7d4);
+    font-size: 1rem;
+    text-align: start;
+  }
+</style>
+
+<main class="not-found">
+  <div class="not-found-inner">
+    <div class="not-found-cover" aria-hidden="true">
+      <i class="not-found-compass"></i>
+    </div>
+    <div>
+      <h1>Page not found</h1>
+      <p>This page may have moved, or the link may be out of date.</p>
+      <br>
+      <p class="button">
+        <a href="{{ '/' | relative_url }}">Back to home</a>
+      </p>
+    </div>
+  </div>
+</main>
