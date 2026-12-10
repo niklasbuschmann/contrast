@@ -23,7 +23,7 @@ document.addEventListener('DOMContentLoaded', () => {
       $('dialog main div').innerHTML = posts.filter(post => post.text.includes(term))
         .map(({title, content, url, date}) => {
           const start = Math.max(0, Math.min(content.toLowerCase().indexOf(term)) - 60);
-          const excerpt = content.slice(start, start + 340);
+          const excerpt = content.slice(start, start + 180);
           const mark = text => term ? text.replace(new RegExp(RegExp.escape(term), 'gi'), '<mark>$&</mark>') : text;
           return `<article onclick="window.location.href = '${url}'"><header><a>${mark(title)}</a><time datetime="${date}">${new Date(date).toLocaleDateString('en-US', {month: 'short', year: 'numeric'})}</time></header><div>${mark(excerpt)}</div></article>`;
         })
