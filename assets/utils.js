@@ -17,14 +17,14 @@ document.addEventListener('DOMContentLoaded', () => {
 document.body.style.colorScheme = localStorage.getItem('theme') || 'light dark';
 
 window.toggle = () => {
-  const light = localStorage.getItem('theme') == 'light' || matchMedia('(prefers-color-scheme: light)').matches;
-  localStorage.setItem('theme', light ? 'dark' : 'light');
+  const light = localStorage.theme ? localStorage.theme == 'light' : matchMedia('(prefers-color-scheme: light)').matches;
+  localStorage.theme = light ? 'dark' : 'light';
   document.body.style.colorScheme = light ? 'dark' : 'light';
 };
 
 window.search = async () => {
   $('dialog').showModal();
-  const posts = JSON.parse(localStorage.getItem('posts') || null) || await fetch($('dialog').dataset.searchUrl).then(response => response.json());
+  const posts = JSON.parse(localStorage.posts || null) || await fetch($('dialog').dataset.searchUrl).then(response => response.json());
   posts.forEach(post => post.text = [post.title, post.content].concat(post.categories || []).concat(post.tags || []).join(' ').toLowerCase());
   $('dialog input').oninput = ({target}) => {
     const term = target.value.toLowerCase().trim();
@@ -39,5 +39,5 @@ window.search = async () => {
   };
   $('dialog').onclick = () => $('dialog').close();
   $('dialog main').onclick = event => event.stopPropagation();
-  localStorage.setItem('posts', JSON.stringify(posts));
+  localStorage.posts = JSON.stringify(posts);
 };
