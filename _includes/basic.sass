@@ -51,19 +51,15 @@ p
 
 a
   color: light-dark(#46f, #38f)
-  transition: .25s
+  transition: .2s ease
   box-shadow: 0 2px transparent
-  text-decoration: none
+  text-decoration: inherit
+  &:hover
+    box-shadow: 0 2px
   body > header &, footer &, nav &
     font-weight: bold
   header &, footer &, nav &:not(:hover)
     color: inherit
-  article &:hover
-    text-decoration: underline solid
-  body > header &:hover, body > footer &:hover
-    box-shadow: 0 2px
-  footer &
-    margin: .5em 0
 
 hr
   border: 1px solid gray(25%)
