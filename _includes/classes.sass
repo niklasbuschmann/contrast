@@ -30,11 +30,6 @@ header.hero, .archive header
   hr
     margin: 1em 0
 
-.full
-  font-size: 1.6em
-  width: 100%
-  margin: .1em 0 .7em
-
 .video
   width: 100%
   height: auto
@@ -43,6 +38,11 @@ header.hero, .archive header
 .hover nav:has(svg) a:hover
   color: gray(100)
   box-shadow: none
+
+.hover:has(nav + nav) h1
+  font-size: 1.6em
+  width: 100%
+  margin: .1em 0 .6em
 
 .button a
   display: inline-block
