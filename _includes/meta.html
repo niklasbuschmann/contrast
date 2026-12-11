@@ -4,7 +4,7 @@
     <h1>{{ include.post.title | escape }}</h1>
     <p>{{ include.post.description | escape }}</p>
   </div>
-  <div><img src="{{ include.post.hero | relative_url }}" width="300"></div>
+  <img src="{{ include.post.hero | relative_url }}">
 </header>
 <hr>
 {% else %}
