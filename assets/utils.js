@@ -28,7 +28,10 @@ window.search = async () => {
   posts.forEach(post => post.text = [post.title, post.content].concat(post.categories || []).concat(post.tags || []).join(' ').toLowerCase());
   $('dialog input').oninput = ({target}) => {
     const term = target.value.toLowerCase().trim();
-    const mark = text => text.replace(term, `<mark>${term}</mark>`);
+    const mark = text => {
+      const start = text.toLowerCase().indexOf(term);
+      return start < 0 || !term ? text : text.replace(text.slice(start, start + term.length), '<mark>$&</mark>');
+    };
     $('dialog main div').innerHTML = posts.filter(post => post.text.includes(term))
       .map(({title, content, url, date}) => {
         const start = Math.max(content.toLowerCase().indexOf(term) - 60, 0);

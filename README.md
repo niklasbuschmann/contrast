@@ -17,6 +17,7 @@ Just fork this [repository](https://github.com/niklasbuschmann/contrast) to `you
  - no external ressources
  - optional sidebar
  - archive page
+ - full-text RSS at `/rss.xml` and Atom at `/feed.xml`
  - search posts by title, tags, categories, and content
  - syntax highlighting
  - supports comments via [disqus](https://disqus.com/) or [isso](http://posativ.org/isso/)
@@ -34,7 +35,9 @@ bundle exec jekyll serve
 
 ## Config
 
-Your `_config.yml` could for example look like this:
+Set `url` to your public origin and `baseurl` to the site path when deploying in a subdirectory. Both feeds use these settings for article links.
+
+Example `_config.yml`
 
 ```yaml
 title: "Blog Title"
@@ -60,7 +63,7 @@ external:                       # accepts {file, title, url, icon}
   - {title: "", url: "javascript:toggle()"}
   - {title: "", url: "javascript:search()"}
   - {title: Github, icon: github, url: "https://github.com/niklasbuschmann/contrast"}
-  - {title: Subscribe, icon: rss, url: "/feed.xml"}
+  - {title: Subscribe, icon: rss, url: "/rss.xml"}
 
 comments:
 #  disqus_shortname: ""         # see https://disqus.com

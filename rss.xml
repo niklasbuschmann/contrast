@@ -1,0 +1,25 @@
+---
+layout: null
+sitemap: false
+---
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ site.title | xml_escape }}</title>
+    <link>{{ "/" | absolute_url | xml_escape }}</link>
+    <description>{{ site.description | default: site.title | xml_escape }}</description>
+    <atom:link href="{{ page.url | absolute_url | xml_escape }}" rel="self" type="application/rss+xml"/>
+    {% assign limit = site.feed.posts_limit | default: 10 -%}
+    {% assign posts = site.posts | where_exp: "post", "post.draft != true" -%}
+    {% for post in posts limit: limit -%}
+    {% assign link = post.url | absolute_url | xml_escape -%}
+    <item>
+      <title>{{ post.title | xml_escape }}</title>
+      <link>{{ link }}</link>
+      <guid>{{ link }}</guid>
+      <pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
+      <description xml:base="{{ link }}">{{ post.content | xml_escape }}</description>
+    </item>
+    {% endfor -%}
+  </channel>
+</rss>

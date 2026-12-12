@@ -14,8 +14,9 @@
 <link rel="stylesheet" href="{{ "/assets/index.css" | relative_url }}">
 {%- endif -%}
 <link rel="stylesheet" href="{{ "/assets/PT-Sans/index.css" | relative_url }}">
+<link rel="alternate" href="{{ "/rss.xml" | relative_url }}" type="application/rss+xml" title="{{ site.title | escape }}">
 {%- if site.plugins contains "jekyll-feed" -%}
-<link rel="alternate" href="{{ site.feed.path | default: "/feed.xml" | relative_url }}" type="application/atom+xml" title="{{ site.title }}">
+<link rel="alternate" href="{{ site.feed.path | default: "/feed.xml" | relative_url }}" type="application/atom+xml" title="{{ site.title | escape }}">
 {%- endif -%}
 <script type="module" src="{{ "/assets/utils.js" | relative_url }}"></script>
 {%- if page.mathjax or site.mathjax -%}
