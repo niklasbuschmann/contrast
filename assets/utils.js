@@ -25,18 +25,19 @@ window.toggle = () => {
 window.search = async () => {
   $('dialog').showModal();
   const posts = JSON.parse(localStorage.posts || null) || await fetch($('dialog').dataset.searchUrl).then(response => response.json());
-  posts.forEach(post => post.text = [post.title, post.content].concat(post.categories || []).concat(post.tags || []).join(' ').toLowerCase());
+  posts.forEach(post => {
+    post.time = new Date(post.date).toLocaleDateString('en-US', {month: 'short', year: 'numeric'});
+    post.text = [post.title, post.content].concat(post.categories || []).concat(post.tags || []).join(' ').toLowerCase();
+    post.extract = regex => post.content.slice(Math.max(0, post.content.search(regex) - 60), Math.max(0, post.content.search(regex) - 60)  + 180);
+  });
   $('dialog input').oninput = ({target}) => {
-    const mark = str => str.replace(new RegExp(RegExp.escape(target.value.trim()), 'i'), m => `<mark>${m}</mark>`);
-    $('dialog main div').innerHTML = posts.filter(p => re.test(p.text))
-      .map(({title, content, url, date}) => {
-        const start = Math.max(0, content.search(re) - 60);
-        const time = new Date(date).toLocaleDateString('en-US', {month: 'short', year: 'numeric'});
-        return `<article onclick="location.href='${url}'">
-          <header><a>${mark(title)}</a><time datetime="${date}">${time}</time></header>
-          <div>${mark(content.slice(start, start + 180))}</div>
-        </article>`;
-      }).join('');
+    const regex = new RegExp(RegExp.escape(target.value.trim()), 'i');
+    const mark = str => str.replace(regex, text => `<mark>${text}</mark>`);
+    $('dialog main div').innerHTML = posts.filter(post => regex.test(post.text))
+      .map(({title, extract, url, date, time}) => `<article onclick="location.href='${url}'">
+        <header><a>${mark(title)}</a><time datetime="${date}">${time}</time></header>
+        <div>${mark(extract(regex))}</div>
+      </article>`).join('');
   };
   $('dialog').onclick = ({target, currentTarget}) => {
     if (target == currentTarget) dialog.close();
