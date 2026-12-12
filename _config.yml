@@ -18,10 +18,10 @@ navigation:                     # accepts {file, title, url, icon}
   - {file: "README.md", sidebaricon: address-card}
 
 external:                       # accepts {file, title, url, icon}
-  - {title: "", url: "javascript:toggle()"}
+  - {icon: toggle, url: "javascript:toggle()"}
   - {title: Github, icon: github, url: "https://github.com/niklasbuschmann/contrast"}
   - {title: Subscribe, icon: rss, url: "/feed.xml"}
-  - {title: "", url: "javascript:search()"}
+  - {icon: magnify, url: "javascript:search()"}
 
 comments:
 #  disqus_shortname: ""         # see https://disqus.com
