@@ -27,20 +27,19 @@ window.search = async () => {
   const posts = JSON.parse(localStorage.posts || null) || await fetch($('dialog').dataset.searchUrl).then(response => response.json());
   posts.forEach(post => post.text = [post.title, post.content].concat(post.categories || []).concat(post.tags || []).join(' ').toLowerCase());
   $('dialog input').oninput = ({target}) => {
-    const term = target.value.toLowerCase().trim();
-    const mark = text => {
-      const start = text.toLowerCase().indexOf(term);
-      return start < 0 || !term ? text : text.replace(text.slice(start, start + term.length), '<mark>$&</mark>');
-    };
-    $('dialog main div').innerHTML = posts.filter(post => post.text.includes(term))
+    const mark = str => str.replace(new RegExp(RegExp.escape(target.value.trim()), 'i'), m => `<mark>${m}</mark>`);
+    $('dialog main div').innerHTML = posts.filter(p => re.test(p.text))
       .map(({title, content, url, date}) => {
-        const start = Math.max(content.toLowerCase().indexOf(term) - 60, 0);
-        const excerpt = content.slice(start, start + 180);
-        return `<article onclick="window.location.href = '${url}'"><header><a>${mark(title)}</a><time datetime="${date}">${new Date(date).toLocaleDateString('en-US', {month: 'short', year: 'numeric'})}</time></header><div>${mark(excerpt)}</div></article>`;
-      })
-      .join('');
+        const start = Math.max(0, content.search(re) - 60);
+        const time = new Date(date).toLocaleDateString('en-US', {month: 'short', year: 'numeric'});
+        return `<article onclick="location.href='${url}'">
+          <header><a>${mark(title)}</a><time datetime="${date}">${time}</time></header>
+          <div>${mark(content.slice(start, start + 180))}</div>
+        </article>`;
+      }).join('');
   };
-  $('dialog').onclick = () => $('dialog').close();
-  $('dialog main').onclick = event => event.stopPropagation();
+  $('dialog').onclick = ({target, currentTarget}) => {
+    if (target == currentTarget) dialog.close();
+  };
   localStorage.posts = JSON.stringify(posts);
 };
