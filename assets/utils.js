@@ -40,7 +40,7 @@ window.search = async () => {
       </article>`).join('');
   };
   $('dialog').onclick = ({target, currentTarget}) => {
-    if (target == currentTarget) dialog.close();
+    if (target == currentTarget) $('dialog').close();
   };
   localStorage.posts = JSON.stringify(posts);
 };
