@@ -5,7 +5,7 @@ description: "Showcase of markdown features such a headings, blockquotes, tables
 mathjax: true
 ---
 
-![Dawn](../assets/dawn.svg)
+![Dawn]({{"/assets/dawn.svg" | relative_url }})
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
