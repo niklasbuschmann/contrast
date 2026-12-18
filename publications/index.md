@@ -17,13 +17,18 @@ Baker Lab members displayed in bold in the author lines.
 
 ---
 
-<a id="5480138">&nbsp;</a>
+<a id="10.1021/acsami.6c23179">&nbsp;</a>
 <div class="pub">
-    <span class="pub-title"><a href="https://pubs.acs.org/aamick/article-abstract/18/49/67960/5480138/Methacrylate-Surface-Chemistry-as-a-Modulator-of?redirectedFrom=fulltext" target="_new">Methacrylate Surface Chemistry as a Modulator of</a></span>
-    <span class="pub-authors"><span class="pub-member-author" title='An official member of the lab at the time of publication'>Baker, J.L.</span></span>
+<div class='altmetric-embed' data-badge-type='donut' data-doi="10.1021/acsami.6c23179"></div>
+<div class="__dimensions_badge_embed__" data-doi="10.1021/acsami.6c23179" data-hide-zero-citations="true" data-legend="hover-bottom" data-style="small_circle"></div>
+    <span class="pub-title"><a href="https://doi.org/10.1021/acsami.6c23179" target="_new">Methacrylate Surface Chemistry as a Modulator of Salivary Pellicle Composition and Early Oral Biofilm Formation: A Proof-of-Concept Study</a></span>
+    <span class="pub-authors">Tsuzuki-Gorham, F.M., Wong, J.R., Krieger, M.C., Logan, M.G., Lewis, S.H., <span class="pub-member-author" title='An official member of the lab at the time of publication'>Baker, J.L.</span>, de Lucena, F.S., Pfeifer, C.S.</span>
     <div class="pub-info">
+    <div class="pub-highlights">
+    <span style="display: inline-block; padding-bottom: 5px;">- Hydrophilic PEGDMA surfaces adsorbed more protein and produced a pellicle composition closer to whole saliva than hydrophobic BisEMA surfaces.</span><br>    <span style="display: inline-block; padding-bottom: 5px;">- <i>S. mutans</i> biofilm biomass was lower on PEGDMA than on BisEMA, while dual-species biomass and viable counts did not differ significantly.</span><br><span style="display: inline-block; padding-bottom: 5px;">- Plaque-derived microcosms showed substrate-dependent shifts in taxa, including enrichment of <i>S. mutans</i> and <i>Veillonella</i> on BisEMA.</span>
     </div>
-    <span class="pub-journal"> 📚 <b>ACS Applied Materials &amp; Interfaces</b>, 2026, 18(49), 67960 | 🔍 <a href="http://scholar.google.com/scholar?hl=en&q=Methacrylate+Surface+Chemistry+as+a+Modulator" target="_blank">Google Scholar</a> | 🔗 <a href="https://pubs.acs.org/aamick/article-abstract/18/49/67960/5480138/Methacrylate-Surface-Chemistry-as-a-Modulator-of?redirectedFrom=fulltext" target="_blank">ACS link</a></span>
+    </div>
+    <span class="pub-journal"> 📚 <b>ACS Applied Materials &amp; Interfaces</b>, 2026, 18(49), 67960 | 🔍 <a href="http://scholar.google.com/scholar?hl=en&q=Methacrylate+Surface+Chemistry+Salivary+Pellicle+Biofilm" target="_blank">Google Scholar</a> | 🔗 <a href="https://doi.org/10.1021/acsami.6c23179" target="_blank">doi:10.1021/acsami.6c23179</a></span>
 </div>
 
 <a id="10.1128/mbio.00647-26">&nbsp;</a>
