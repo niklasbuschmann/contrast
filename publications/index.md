@@ -17,6 +17,15 @@ Baker Lab members displayed in bold in the author lines.
 
 ---
 
+<a id="5480138">&nbsp;</a>
+<div class="pub">
+    <span class="pub-title"><a href="https://pubs.acs.org/aamick/article-abstract/18/49/67960/5480138/Methacrylate-Surface-Chemistry-as-a-Modulator-of?redirectedFrom=fulltext" target="_new">Methacrylate Surface Chemistry as a Modulator of</a></span>
+    <span class="pub-authors"><span class="pub-member-author" title='An official member of the lab at the time of publication'>Baker, J.L.</span></span>
+    <div class="pub-info">
+    </div>
+    <span class="pub-journal"> 📚 <b>ACS Applied Materials &amp; Interfaces</b>, 2026, 18(49), 67960 | 🔍 <a href="http://scholar.google.com/scholar?hl=en&q=Methacrylate+Surface+Chemistry+as+a+Modulator" target="_blank">Google Scholar</a> | 🔗 <a href="https://pubs.acs.org/aamick/article-abstract/18/49/67960/5480138/Methacrylate-Surface-Chemistry-as-a-Modulator-of?redirectedFrom=fulltext" target="_blank">ACS link</a></span>
+</div>
+
 <a id="10.1128/mbio.00647-26">&nbsp;</a>
 <div class="pub">
 <div class='altmetric-embed' data-badge-type='donut' data-doi="10.1128/mbio.00647-26"></div>
