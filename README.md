@@ -66,7 +66,7 @@ Contrast comes preinstalled with a leightweight alternative to MathJax called [K
 
 ## Screenshot
 
-![screenshot](https://niklasbuschmann.de/contrast.png))
+![screenshot](https://niklasbuschmann.de/contrast.png)
 
 ## Installation
 
