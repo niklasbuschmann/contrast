@@ -19,12 +19,14 @@ body
     box-shadow: 0 -1px gray(12%)
 
 body > header, body > footer
+  {% unless site.show_minimal %}
+  background: light(21, 17)
+  color: white
+  {% endunless %}
   display: flex
   flex-wrap: wrap
   justify-content: space-between
   align-items: center
-  background: light(21, 17)
-  color: white
   nav
     display: flex
     flex-wrap: wrap

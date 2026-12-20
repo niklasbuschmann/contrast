@@ -6,10 +6,10 @@
 <meta name="author" content="{{ page.author | default: site.author | escape }}">
 <meta name="generator" content="Jekyll v{{ jekyll.version }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
-{%- if site.show_minimal -%}
-<link rel="stylesheet" href="{{ "/assets/minimal.css" | relative_url }}">
-{%- elsif site.show_frame -%}
+{%- if site.show_frame -%}
 <link rel="stylesheet" href="{{ "/assets/frame.css" | relative_url }}">
+{%- elsif site.show_minimal -%}
+<link rel="stylesheet" href="{{ "/assets/minimal.css" | relative_url }}">
 {%- else -%}
 <link rel="stylesheet" href="{{ "/assets/index.css" | relative_url }}">
 {%- endif -%}
