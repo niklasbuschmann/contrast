@@ -12,26 +12,13 @@ Just fork this [repository](https://github.com/niklasbuschmann/contrast) to `you
 
 ## Features
 
- - dark mode
- - [KaTeX](https://katex.org) included
- - no external ressources
- - optional sidebar
+ - dark mode included
+ - [KaTeX](https://katex.org) support
  - archive page
  - full-text RSS at `/rss.xml` and Atom at `/feed.xml`
  - search posts by title, tags, categories, and content
  - syntax highlighting
  - supports comments via [disqus](https://disqus.com/) or [isso](http://posativ.org/isso/)
-
-## Installation
-
-To run locally [install Ruby](https://www.ruby-lang.org/en/documentation/installation/) and then run:
-
-```
-git clone https://github.com/niklasbuschmann/contrast.git
-cd contrast
-gem install bundler jekyll jekyll-feed
-bundle exec jekyll serve
-```
 
 ## Config
 
@@ -77,12 +64,80 @@ plugins:
 
 Contrast comes preinstalled with a leightweight alternative to MathJax called [KaTeX](https://katex.org/). To display equations in a post simply set `mathjax: true` in the article's front matter. [Jektex](https://github.com/yagarea/jektex) can be used to pre-render math on the server side.
 
+## Screenshot
+
+![screenshot](https://niklasbuschmann.de/contrast.png))
+
+## Installation
+
+### Jekyll
+
+Install [Ruby 3.4](https://www.ruby-lang.org/en/documentation/installation/) with its development tools. The `bundle add` command installs the blog’s dependencies. Then run:
+
+```sh
+git clone https://github.com/niklasbuschmann/contrast.git blog
+cd blog
+gem install bundler jekyll jekyll-feed
+bundle exec jekyll serve
+```
+
+Open [localhost:4000](http://localhost:4000/) and edit `_posts/2017-03-01-welcome-to-jekyll.md`.
+
+
+### Astro
+
+Install [Node.js 24](https://nodejs.org/en/download) and run:
+
+```sh
+git clone https://github.com/niklasbuschmann/contrast-astro-demo.git blog
+cd blog
+npm install
+npm run dev
+```
+
+Open [localhost:4321](http://localhost:4321/) and edit `posts/welcome.md`.
+
+### Zola
+
+Install [Zola](https://www.getzola.org/documentation/getting-started/installation/) and run:
+
+```sh
+git clone https://github.com/niklasbuschmann/contrast-zola.git blog
+cd blog
+zola serve
+```
+
+Open [localhost:1111](http://localhost:1111/) and edit `content/2017-03-01-welcome-to-zola.md`.
+
+### Hexo
+
+Install [Node.js 24](https://nodejs.org/en/download) and run:
+
+```sh
+git clone https://github.com/niklasbuschmann/contrast-hexo-demo.git blog
+cd blog
+npm ci
+npm run dev
+```
+
+Open [localhost:4000/contrast-hexo-demo/](http://localhost:4000/contrast-hexo-demo/) and edit `source/_posts/welcome.md`.
+
+### Hugo
+
+Install [Hugo](https://gohugo.io/installation/) and run:
+
+```sh
+hugo new site blog --format yaml
+cd blog
+git clone https://github.com/niklasbuschmann/contrast-hugo.git themes/contrast
+echo 'theme: contrast' >> hugo.yaml
+hugo new content posts/hello.md
+echo 'Hello, world!' >> content/posts/hello.md
+hugo server --buildDrafts
+```
+
+Open [localhost:1313](http://localhost:1313/).
+
 ## License
 
 [public domain](http://unlicense.org/)
-
-## Screenshots
-
-![screenshot](https://github.com/user-attachments/assets/8f0ef4bc-f079-495e-8c31-5867b8ccd25c)
-
-![screenshot](https://github.com/user-attachments/assets/e5e6d189-3251-41f4-baba-ff42be65f666)
