@@ -9,7 +9,7 @@ categories: media
 To give a sense of the kinds of research I am doing, here is some of my recent work, mainly on healthcare and peer interactions for personal growth and wellbeing, involving design, ethnographic studies, and technology development.
 
 
-## Selected Publications
+## Selected Publications (Please check <a href= "https://scholar.google.com/citations?user=B9M48i8AAAAJ"> Google Scholar</a> for more updated publications)
 
  - Wang, W. , **Ding, X. (S.)** and Hirskyj-Douglas, I., Everyday Space as an Interface for Health Data Engagement: Designing Tangible Displays of Stress Data. In: DIS '23: Designing Interactive Systems Conference, Pittsburgh, PA, USA, 10-14 July 2023, pp. 1648-1659. ISBN 9781450398930
  
