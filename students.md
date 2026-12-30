@@ -10,11 +10,7 @@ There are some funding opportunities and scholarships for Ph.D. studies in the S
 
 Learn more about <a href= "https://www.gla.ac.uk/explore/abouttheuniversity/"> the University of Glasgow</a>.
 
-## Current Students
-
- - Weiyun Wang (Ph.D.)
- - Jinling Huang (Ph.D.)
- - Zhennai Yi (Intern)
+Please check my research group <a href="https://xianghuading.github.io/Care-Computing-Group"> Care Computing Group (CCG)</a> for more information.
 
 ![uog](assets/uog.jpg) 
 
