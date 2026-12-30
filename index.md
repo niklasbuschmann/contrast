@@ -4,7 +4,11 @@ categories: media
 title: 
 ---
  
-I am a Senior Lecturer (Associate Professor) in the School of Computer Science at the University of Glasgow, UK. Before I moved to Glasgow the end of 2021, I was an Associate Professor at Fudan University, Shanghai, China. I received my Ph.D. at the University of California, Irvine, USA. in 2010. At Glasgow, I am running <a href="https://xianghuading.github.io/Care-Computing-Group"> Care Computing Group (CCG)</a>, and leading the brand-new Msc programme in HCI, which is now open for <a href="https://gla.ac/HCI-LI ">applications </a> for 2026:
+I am a Senior Lecturer (Associate Professor) in the School of Computing Science at the University of Glasgow, UK. Before I moved to Glasgow the end of 2021, I was an Associate Professor at Fudan University, Shanghai, China. I received my Ph.D. at the University of California, Irvine, USA. in 2010. At Glasgow, I lead the <a href="https://xianghuading.github.io/Care-Computing-Group"> Care Computing Group (CCG)</a>, conducting HCI research in health and care, challenging and sensitive domains in which interactive technologies must be designed with particular care.
+
+<iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7510714709180993536?compact=1" height="399" width="504" frameborder="0" allowfullscreen="" title="Embedded post"></iframe>
+
+I also lead our new Msc programme in HCI, where you have the chance to learn from a world leading team in HCI:
 
 {% include embed.html url="https://www.youtube.com/embed/J2LjhYq9_pw?si=1FyhCM5yesAQSF3B" %}
 
