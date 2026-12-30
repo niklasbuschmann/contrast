@@ -5,7 +5,7 @@ title:
 ---
  
  ![my profile image](assets/sunset_ding.jpg){: width="50%"}{: style="float: left; margin-right: 3em;"} 
-I am a Senior Lecturer (Associate Professor) in the School of Computing Science at the University of Glasgow, UK. Before I moved to Glasgow the end of 2021, I was an Associate Professor at Fudan University, Shanghai, China. I received my Ph.D. at the University of California, Irvine, USA. in 2010. At Glasgow, I lead the <a href="https://xianghuading.github.io/Care-Computing-Group"> Care Computing Group (CCG)</a>, conducting HCI research in health and care, challenging and sensitive domains in which interactive technologies must be designed with particular care.
+I am a Senior Lecturer (Associate Professor) in the School of Computing Science at the University of Glasgow, UK. Before I moved to Glasgow the end of 2021, I was an Associate Professor at Fudan University, Shanghai, China. I received my Ph.D. at the University of California, Irvine, USA. in 2010. At Glasgow, I lead the <a href="https://xianghuading.github.io/Care-Computing-Group"> Care Computing Group (CCG)</a>, conducting HCI research in health and care, a challenging and sensitive domain in which interactive technologies must be designed with particular care.
 
 {% include embed.html url="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7510714709180993536?compact=1" %}
 
