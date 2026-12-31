@@ -1,0 +1,55 @@
+name: Add a publication
+
+on:
+  workflow_dispatch:
+    inputs:
+      doi:
+        description: "DOI of the paper"
+        required: true
+      rank:
+        description: "Rank"
+        type: choice
+        default: none
+        options: [none, JCR Q1, JCR Q2, JCR Q3, JCR Q4, SJR Q1, SJR Q2, SJR Q3, SJR Q4, "CORE A*", CORE A, CORE B, CORE C, Web of Science]
+      impact:
+        description: "Impact factor, for example 4.9 (optional)"
+      impact_year:
+        description: "JCR year of the impact factor, for example 2025 (optional)"
+      conference:
+        description: "Conference name, only if the DOI record has a poor one"
+      place:
+        description: "Conference place and dates, only if missing"
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency: site-data # never at the same moment as the Google Scholar update
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Add the paper
+        env:
+          DOI: ${{ inputs.doi }}
+          RANK: ${{ inputs.rank }}
+          IMPACT: ${{ inputs.impact }}
+          IMPACT_YEAR: ${{ inputs.impact_year }}
+          CONFERENCE: ${{ inputs.conference }}
+          PLACE: ${{ inputs.place }}
+        run: >
+          python3 scripts/add_publication.py --rank="$RANK" --impact="$IMPACT" --impact-year="$IMPACT_YEAR"
+          --conference="$CONFERENCE" --place="$PLACE" -- "$DOI"
+      - name: Save and republish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Add a publication"
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

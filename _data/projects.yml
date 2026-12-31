@@ -1,0 +1,46 @@
+# Used by the English and the French page. To add a project, copy a block and change it.
+# When a project ends, move its block from "current" to "completed".
+
+current:
+  - years: "2024–2027"
+    title_en: "Natural disasters and artificial intelligence"
+    title_fr: "Catastrophes naturelles et intelligence artificielle"
+    en: "Artificial intelligence applied to floods and seismology. With partners in Egypt, the United Arab Emirates and Saudi Arabia."
+    fr: "Intelligence artificielle appliquée aux inondations et à la sismologie. Avec des partenaires en Égypte, aux Émirats arabes unis et en Arabie saoudite."
+
+completed:
+  - years: "2022–2025"
+    title_en: "OASSIS: Towards more sustainable software organisations"
+    title_fr: "OASSIS : vers des organisations logicielles plus durables"
+    en: "A holistic approach to economic, human and environmental sustainability. University of Murcia, Spain."
+    fr: "Une approche holistique de la durabilité économique, humaine et environnementale. Université de Murcie, Espagne."
+
+  - years: "2022–2025"
+    title_en: "METAIRVERSE: Air pollution control system in cities"
+    title_fr: "METAIRVERSE : système de contrôle de la pollution de l’air dans les villes"
+    en: "Digital technology based on new predictive models integrated in sustainable metaverse channels."
+    fr: "Technologie numérique fondée sur de nouveaux modèles prédictifs intégrés dans des canaux de métavers durables."
+
+  - years: "2020–2023"
+    title_en: "Diagnosis and treatment of breast cancer using machine learning"
+    title_fr: "Diagnostic et traitement du cancer du sein par apprentissage automatique"
+    en: "UM6P and ENSIAS, Morocco."
+    fr: "UM6P et ENSIAS, Maroc."
+
+  - years: "2019–2022"
+    title_en: "BIZDEVOPS-Global-UMU"
+    title_fr: "BIZDEVOPS-Global-UMU"
+    en: "University of Murcia, Spain."
+    fr: "Université de Murcie, Espagne."
+
+  - years: "2019–2022"
+    title_en: "Facilitating access to reproductive health services for refugee women in Morocco"
+    title_fr: "Faciliter l’accès des femmes réfugiées aux services de santé reproductive au Maroc"
+    en: "UM6P and ENSIAS."
+    fr: "UM6P et ENSIAS."
+
+  - years: "2015–2020"
+    title_en: "Mobile personal health records in Morocco"
+    title_fr: "Dossiers médicaux personnels mobiles au Maroc"
+    en: "ENSIAS, Mohammed V University in Rabat."
+    fr: "ENSIAS, Université Mohammed V de Rabat."

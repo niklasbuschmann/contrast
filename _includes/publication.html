@@ -1,0 +1,27 @@
+{%- assign p = include.p -%}{%- assign t = site.data.text[page.lang] | default: site.data.text.en -%}
+<li class="pub" id="{{ p.id }}" data-year="{{ p.year }}" data-type="{{ p.type }}">
+  <p class="pub-title">{% if p.doi %}<a href="https://doi.org/{{ p.doi }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
+  <p class="pub-authors">
+    {%- for a in p.authors -%}
+      {%- assign n = a | split: ", " -%}
+      {%- if a == "Hosni, M." -%}<strong>{{ n[1] }} {{ n[0] }}</strong>{%- else -%}{{ n[1] }} {{ n[0] }}{%- endif -%}
+      {%- unless forloop.last -%}, {% endunless -%}
+    {%- endfor -%}
+  </p>
+  <p class="pub-venue"><em>{{ p.venue }}</em>
+    {%- if p.event %}, {% include french.html text=p.event %}{% endif -%}
+    {%- if p.series %}. {{ p.series }}{% endif -%}
+    {%- if p.volume %}, vol. {{ p.volume }}{% endif -%}
+    {%- if p.number %}, {% if page.lang == "fr" %}n°&nbsp;{% else %}no. {% endif %}{{ p.number }}{% endif -%}
+    {%- if p.article %}, art. {{ p.article }}{% endif -%}
+    {%- if p.pages %}, pp. {{ p.pages }}{% endif -%}
+    {%- if p.publisher %}. {{ p.publisher }}{% endif -%}
+    {%- if p.note %}. {{ p.note }}{% endif -%}
+    , {{ p.year }}.</p>
+  <p class="pub-meta">
+    <span class="tag {{ p.type }}">{{ t[p.type] }}</span>
+    {%- if p.rank %} <span class="tag rank">{{ p.index }} {{ p.rank }}</span>{% elsif p.index == "WoS" %} <span class="tag rank">Web of Science</span>{% endif -%}
+    {%- if p.impact %} <span class="impact">{{ t.impact }} {% if page.lang == "fr" %}{{ p.impact | replace: ".", "," }}{% else %}{{ p.impact }}{% endif %} (JCR {{ p.impact_year }})</span>{% endif -%}
+    <span class="pub-actions" hidden><button type="button" data-act="cite">{{ t.cite }}</button><button type="button" data-act="bibtex">BibTeX</button></span>
+  </p>
+</li>

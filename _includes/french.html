@@ -1,0 +1,1 @@
+{%- assign out = include.text -%}{%- if page.lang == "fr" -%}{%- for w in site.data.text.to_french -%}{%- assign out = out | replace: w[0], w[1] -%}{%- endfor -%}{%- endif -%}{{ out -}}

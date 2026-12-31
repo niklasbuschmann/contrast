@@ -1,0 +1,35 @@
+# Used by the English and the French page. To add a student, copy a block and change it.
+# When a student defends, move the block to "graduated" and replace "since" with "defended".
+
+current:
+  - topic: "AI for Stock Market Movement"
+    school: "ENSAM-Meknès"
+    since: 2024
+
+  - topic: "AI for Predictive Maintenance"
+    school: "Mines Rabat"
+    since: 2024
+
+  - topic: "Preprocessing Techniques for Stock Market Movement"
+    school: "Mines Rabat"
+    since: 2024
+
+  - topic: "Multi-Modal Representation Learning for Recommendation Systems"
+    school: "Mines Rabat"
+    since: 2024
+
+graduated:
+  - topic: "Ensemble Feature Selection for Heart Disease"
+    school: "ENSIAS, Rabat"
+    defended: 2022-03-05
+    cosupervised: true
+
+  - topic: "Ensemble Methods for Breast Cancer Diagnosis"
+    school: "ENSIAS, Rabat"
+    defended: 2021-09-11
+    cosupervised: true
+
+projects:
+  - number: 21
+    en: "engineering student projects in artificial intelligence and data science, ENSAM-Meknès, since 2022"
+    fr: "projets d’élèves ingénieurs en intelligence artificielle et science des données, ENSAM-Meknès, depuis 2022"

@@ -1,0 +1,2 @@
+{%- assign k = include.n | divided_by: 1000 -%}{%- assign r = include.n | modulo: 1000 -%}
+{%- if k > 0 -%}{{ k }}{% if page.lang == "fr" %}&#8239;{% else %},{% endif %}{{ r | prepend: "000" | slice: -3, 3 }}{%- else -%}{{ r }}{%- endif -%}

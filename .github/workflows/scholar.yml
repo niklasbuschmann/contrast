@@ -1,0 +1,29 @@
+name: Update Google Scholar numbers
+
+on:
+  schedule:
+    - cron: "23 5 * * 1" # every Monday, 05:23 UTC
+  workflow_dispatch: # adds a "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency: site-data
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/update_scholar.py
+      - name: Save and republish if something changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update Google Scholar numbers"
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

@@ -1,0 +1,57 @@
+{%- assign lang = page.lang | default: "en" -%}{%- assign t = site.data.text[lang] -%}
+{%- assign base = page.url | remove_first: "/fr" -%}{%- if page.url == "/404.html" %}{% assign base = "/" %}{% endif -%}
+{%- if lang == "fr" -%}{%- assign home = "/fr/" -%}{%- assign other = base -%}{%- assign role = site.role_fr -%}{%- assign affiliation = site.affiliation_fr -%}
+{%- else -%}{%- assign home = "/" -%}{%- assign other = base | prepend: "/fr" -%}{%- assign role = site.role -%}{%- assign affiliation = site.affiliation -%}{%- endif -%}
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+{% seo %}
+<link rel="alternate" hreflang="en" href="{{ base | absolute_url }}">
+<link rel="alternate" hreflang="fr" href="{{ base | prepend: "/fr" | absolute_url }}">
+<link rel="icon" href="{{ '/favicon.png' | relative_url }}" sizes="48x48">
+<link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+<a class="skip" href="#content">{{ t.skip }}</a>
+<header class="banner">
+  <a class="lang" href="{{ other | relative_url }}" lang="{% if lang == "fr" %}en{% else %}fr{% endif %}">{{ t.switch }}</a>
+  <img src="{{ site.photo | relative_url }}" alt="" width="132" height="132">
+  <p class="name"><a href="{{ home | relative_url }}">{{ site.title }}</a></p>
+  <p class="role">{{ role }}</p>
+  <p class="affiliation">{{ affiliation }}</p>
+</header>
+<div class="page">
+  <aside>
+    <h2>{{ t.contact }}</h2>
+    <ul class="links">
+      <li><a href="mailto:{{ site.email }}">{% include icons/mail.svg %}<span>{{ site.email }}</span></a></li>
+    </ul>
+    <h2>{{ t.profiles }}</h2>
+    <ul class="links">
+      {%- for l in site.data.links %}
+      {%- capture icon %}icons/{{ l.icon }}.svg{% endcapture %}
+      <li><a href="{{ l.url | escape }}" rel="me">{% include {{ icon }} %}<span>{{ l.name }}</span></a></li>
+      {%- endfor %}
+    </ul>
+  </aside>
+  <div class="card">
+    <nav aria-label="Main">
+      {%- for tab in site.data.tabs %}
+      {%- assign url = tab.url %}{% if lang == "fr" %}{% assign url = tab.url | prepend: "/fr" %}{% endif %}
+      <a href="{{ url | relative_url }}"{% if url == page.url %} aria-current="page"{% endif %}>{{ tab[lang] }}</a>
+      {%- endfor %}
+    </nav>
+    <main id="content">
+      <h1>{{ page.title }}</h1>
+      {{ content }}
+    </main>
+  </div>
+</div>
+<footer>{{ site.title }} · {{ affiliation }}</footer>
+</body>
+</html>

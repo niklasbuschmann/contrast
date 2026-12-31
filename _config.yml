@@ -1,0 +1,23 @@
+title: "Mohamed Hosni"
+author: "Mohamed Hosni"
+description: "Associate Professor of software and data engineering at ENSAM-Meknès, Moulay Ismail University, Morocco."
+url: "https://hosnimohamed.github.io"
+baseurl: ""
+lang: "en"
+
+# Shown in the banner and side column
+role: "Associate Professor"
+role_fr: "Maître de Conférences Habilité"
+affiliation: "ENSAM-Meknès, Moulay Ismail University"
+affiliation_fr: "ENSAM-Meknès, Université Moulay Ismaïl"
+email: "m.hosni@umi.ac.ma"
+photo: "/assets/img/avatar.svg"      # replace with /assets/img/photo.jpg once you add one
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Not part of the public site
+exclude:
+  - README.md
+  - scripts

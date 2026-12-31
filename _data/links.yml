@@ -1,0 +1,8 @@
+# Academic profiles, in the order they appear on the site
+- {name: Google Scholar, icon: googlescholar, url: "https://scholar.google.com/citations?user=Cd2fxdoAAAAJ&hl=en"}
+- {name: ORCID, icon: orcid, url: "https://orcid.org/0000-0001-7336-4276"}
+- {name: Scopus, icon: scopus, url: "https://www.scopus.com/authid/detail.uri?authorId=57189341317"}
+- {name: Web of Science, icon: clarivate, url: "https://www.webofscience.com/wos/author/record/D-2602-2017"}
+- {name: DBLP, icon: dblp, url: "https://dblp.org/pid/182/7927.html"}
+- {name: ResearchGate, icon: researchgate, url: "https://www.researchgate.net/profile/Mohamed_Hosni9"}
+- {name: LinkedIn, icon: linkedin, url: "https://www.linkedin.com/in/hosnimohamed/"}

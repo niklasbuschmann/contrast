@@ -1,0 +1,11 @@
+{%- assign lang = page.lang | default: "en" -%}{%- assign t = site.data.text[lang] -%}
+{%- assign pubs = site.data.publications -%}
+{%- assign s = site.data.scholar -%}{%- assign when = s.updated | date: "%-d %B %Y" -%}
+<dl class="stats">
+<div><dt>{{ t.citations }}</dt><dd>{% include thousands.html n=s.citations %}</dd></div>
+<div><dt>{{ t.h_index }}</dt><dd>{{ s.h_index }}</dd></div>
+<div><dt>{{ t.i10_index }}</dt><dd>{{ s.i10_index }}</dd></div>
+<div><dt>Publications</dt><dd>{{ pubs.size }}</dd></div>
+</dl>
+<p class="fine">{% if lang == "fr" %}Citations, indice h et indice i10 : {% else %}Citations, h-index and i10-index from {% endif %}<a href="{{ site.data.links[0].url | escape }}">Google Scholar</a>, {% include french.html text=when %}.</p>
+{% include ranks.html %}

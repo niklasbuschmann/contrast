@@ -1,0 +1,6 @@
+{%- assign lang = page.lang | default: "en" -%}{%- assign title = "title_" | append: lang -%}
+<ul class="list">
+{%- for p in site.data.projects[include.list] %}
+<li><strong>{{ p[title] }}</strong>, {{ p.years }}. {{ p[lang] }}</li>
+{%- endfor %}
+</ul>

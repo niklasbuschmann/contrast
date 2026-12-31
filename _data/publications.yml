@@ -1,0 +1,765 @@
+# All publications. The easy way to add one is the "Add a publication" form on
+# GitHub (see README.md). To correct one, edit its lines here. The counts on the
+# site update by themselves.
+#
+#   type:   journal | conference
+#   index:  JCR | SJR | CORE | WoS   (where the rank comes from)
+#   rank:   Q1..Q4 for journals, A*, A, B or C for conferences (leave out if none)
+#   impact: impact factor, impact_year: JCR edition
+
+# ---------------------------------------------------------------- Journals
+
+- id: chekira2026watermarkingbased
+  type: journal
+  year: 2026
+  title: "A watermarking-based multimodal healthcare data protection using blockchain and deep learning"
+  authors: ["Chekira, C.", "El-Amarty, N.", "Hosni, M.", "El Fadili, H."]
+  venue: "Biomedical Signal Processing and Control"
+  volume: "120"
+  article: "110021"
+  issn: "1746-8094"
+  doi: "10.1016/j.bspc.2026.110021"
+  index: JCR
+  rank: Q1
+  impact: "4.9"
+  impact_year: 2025
+
+- id: chekira2026combination
+  type: journal
+  year: 2026
+  title: "Evaluating Ensemble Combination Rules for Credit Card Fraud Detection: An Empirical Study"
+  authors: ["Chekira, C.", "Menaoui, R.", "Medarhri, I.", "Hosni, M.", "Belhaj, Z."]
+  venue: "SN Computer Science"
+  volume: "7"
+  number: "5"
+  article: "517"
+  issn: "2662-995X"
+  doi: "10.1007/s42979-026-05135-w"
+  index: SJR
+  rank: Q2
+
+- id: dakhouch2026seismology
+  type: journal
+  year: 2026
+  title: "Application of artificial intelligence in seismology: a bibliometric analysis"
+  authors: ["Dakhouch, H.", "Chourak, M.", "Hosni, M.", "ElGabry, M.", "Hassan, H. M.", "Bengamra, S."]
+  venue: "Mediterranean Geoscience Reviews"
+  volume: "8"
+  number: "3"
+  pages: "1395–1412"
+  issn: "2661-863X"
+  doi: "10.1007/s42990-026-00291-w"
+  index: SJR
+  rank: Q2
+
+- id: benmansour2026maintenance
+  type: journal
+  year: 2026
+  title: "Predictive Maintenance in Industrial Systems Using Machine Learning: A Review"
+  authors: ["Benmansour, O.", "Medarhri, I.", "Hosni, M."]
+  venue: "Statistics, Optimization & Information Computing"
+  volume: "15"
+  number: "4"
+  pages: "2743–2758"
+  issn: "2311-004X"
+  doi: "10.19139/soic-2310-5070-3058"
+  index: JCR
+  rank: Q3
+  impact: "1.2"
+  impact_year: 2025
+
+- id: elbaida2024risk
+  type: journal
+  year: 2024
+  title: "Flood risk decomposed: Optimized machine learning hazard mapping and multi-criteria vulnerability analysis in the city of Zaio, Morocco"
+  authors: ["El Baida, M.", "Boushaba, F.", "Chourak, M.", "Hosni, M.", "Sabar, H.", "Zahaf, T."]
+  venue: "Journal of African Earth Sciences"
+  volume: "220"
+  article: "105431"
+  issn: "1464-343X"
+  doi: "10.1016/j.jafrearsci.2024.105431"
+  index: JCR
+  rank: Q2
+  impact: "2.2"
+  impact_year: 2024
+
+- id: elbaida2024classification
+  type: journal
+  year: 2024
+  title: "Classification machine learning models for urban flood hazard mapping: case study of Zaio, NE Morocco"
+  authors: ["El Baida, M.", "Boushaba, F.", "Chourak, M.", "Hosni, M.", "Sabar, H."]
+  venue: "Natural Hazards"
+  volume: "120"
+  number: "11"
+  pages: "10013–10041"
+  issn: "0921-030X"
+  doi: "10.1007/s11069-024-06596-z"
+  index: JCR
+  rank: Q2
+  impact: "3.7"
+  impact_year: 2022
+
+- id: carrillo2024tools
+  type: journal
+  year: 2024
+  title: "Tools for Requirements Engineering"
+  authors: ["Carrillo de Gea, J. M.", "Ebert, C.", "Hosni, M.", "Vizcaíno, A.", "Nicolás, J.", "Fernández-Alemán, J. L."]
+  venue: "IEEE Software"
+  volume: "41"
+  number: "4"
+  pages: "30–37"
+  issn: "0740-7459"
+  doi: "10.1109/MS.2024.3385466"
+  index: JCR
+  rank: Q1
+  impact: "3.3"
+  impact_year: 2022
+
+- id: elbaida2024review
+  type: journal
+  year: 2024
+  title: "A Systematic Literature Review on Classification Machine Learning for Urban Flood Hazard Mapping"
+  authors: ["El Baida, M.", "Hosni, M.", "Boushaba, F.", "Chourak, M."]
+  venue: "Water Resources Management"
+  volume: "38"
+  number: "15"
+  pages: "5823–5864"
+  issn: "0920-4741"
+  doi: "10.1007/s11269-024-03940-7"
+  index: JCR
+  rank: Q2
+  impact: "3.9"
+  impact_year: 2023
+
+- id: elbaida2024realtime
+  type: journal
+  year: 2024
+  title: "Real-Time Urban Flood Depth Mapping: Convolutional Neural Networks for Pluvial and Fluvial Flood Emulation"
+  authors: ["El Baida, M.", "Boushaba, F.", "Chourak, M.", "Hosni, M."]
+  venue: "Water Resources Management"
+  volume: "38"
+  number: "12"
+  pages: "4763–4782"
+  issn: "0920-4741"
+  doi: "10.1007/s11269-024-03886-w"
+  index: JCR
+  rank: Q2
+  impact: "3.9"
+  impact_year: 2023
+
+- id: benhar2022univariate
+  type: journal
+  year: 2022
+  title: "Univariate and Multivariate Filter Feature Selection for Heart Disease Classification"
+  authors: ["Benhar, H.", "Hosni, M.", "Idri, A."]
+  venue: "Journal of Information Science and Engineering"
+  volume: "38"
+  number: "4"
+  pages: "791–803"
+  issn: "1016-2364"
+  doi: "10.6688/JISE.202207_38(4).0006"
+  index: JCR
+  rank: Q4
+  impact: "0.541"
+  impact_year: 2021
+
+- id: hosni2021value
+  type: journal
+  year: 2021
+  title: "On the value of filter feature selection techniques in homogeneous ensembles effort estimation"
+  authors: ["Hosni, M.", "Idri, A.", "Abran, A."]
+  venue: "Journal of Software: Evolution and Process"
+  volume: "33"
+  number: "6"
+  article: "e2343"
+  issn: "2047-7481"
+  doi: "10.1002/smr.2343"
+  index: JCR
+  rank: Q3
+  impact: "1.178"
+  impact_year: 2019
+
+- id: hosni2021cardiovascular
+  type: journal
+  year: 2021
+  title: "A systematic mapping study for ensemble classification methods in cardiovascular disease"
+  authors: ["Hosni, M.", "Carrillo de Gea, J. M.", "Idri, A.", "El Bajta, M.", "Fernández-Alemán, J. L.", "García-Mateos, G.", "Abnane, I."]
+  venue: "Artificial Intelligence Review"
+  volume: "54"
+  number: "4"
+  pages: "2827–2861"
+  issn: "0269-2821"
+  doi: "10.1007/s10462-020-09914-6"
+  index: JCR
+  rank: Q1
+  impact: "5.747"
+  impact_year: 2019
+
+- id: carrillo2021evaluation
+  type: journal
+  year: 2021
+  title: "Requirements Engineering Tools: An Evaluation"
+  authors: ["Carrillo de Gea, J. M.", "Ebert, C.", "Hosni, M.", "Vizcaíno, A.", "Nicolás, J.", "Fernández-Alemán, J. L."]
+  venue: "IEEE Software"
+  volume: "38"
+  number: "3"
+  pages: "17–24"
+  issn: "0740-7459"
+  doi: "10.1109/MS.2021.3058394"
+  index: JCR
+  rank: Q1
+  impact: "2.589"
+  impact_year: 2019
+
+- id: elouassif2021review
+  type: journal
+  year: 2021
+  title: "Classification techniques in breast cancer diagnosis: A systematic literature review"
+  authors: ["El Ouassif, B.", "Idri, A.", "Hosni, M.", "Abran, A."]
+  venue: "Computer Methods in Biomechanics and Biomedical Engineering: Imaging & Visualization"
+  volume: "9"
+  number: "1"
+  pages: "50–77"
+  issn: "2168-1163"
+  doi: "10.1080/21681163.2020.1811159"
+  index: WoS
+
+- id: idri2020tuning
+  type: journal
+  year: 2020
+  title: "Assessing the impact of parameters tuning in ensemble based breast Cancer classification"
+  authors: ["Idri, A.", "El Ouassif, B.", "Hosni, M.", "Abnane, I."]
+  venue: "Health and Technology"
+  volume: "10"
+  number: "5"
+  pages: "1239–1255"
+  issn: "2190-7188"
+  doi: "10.1007/s12553-020-00453-2"
+  index: WoS
+
+- id: hosni2020lung
+  type: journal
+  year: 2020
+  title: "A mapping study of ensemble classification methods in lung cancer decision support systems"
+  authors: ["Hosni, M.", "García-Mateos, G.", "Carrillo de Gea, J. M.", "Idri, A.", "Fernández-Alemán, J. L."]
+  venue: "Medical & Biological Engineering & Computing"
+  volume: "58"
+  number: "10"
+  pages: "2177–2193"
+  issn: "0140-0118"
+  doi: "10.1007/s11517-020-02223-8"
+  index: JCR
+  rank: Q2
+  impact: "2.022"
+  impact_year: 2019
+
+- id: hosni2019breast
+  type: journal
+  year: 2019
+  title: "Reviewing ensemble classification methods in breast cancer"
+  authors: ["Hosni, M.", "Abnane, I.", "Idri, A.", "Carrillo de Gea, J. M.", "Fernández-Alemán, J. L."]
+  venue: "Computer Methods and Programs in Biomedicine"
+  volume: "177"
+  pages: "89–112"
+  issn: "0169-2607"
+  doi: "10.1016/j.cmpb.2019.05.019"
+  index: JCR
+  rank: Q1
+  impact: "3.632"
+  impact_year: 2019
+
+- id: hosni2019fuzzy
+  type: journal
+  year: 2019
+  title: "Evaluating filter fuzzy analogy homogenous ensembles for software development effort estimation"
+  authors: ["Hosni, M.", "Idri, A.", "Abran, A."]
+  venue: "Journal of Software: Evolution and Process"
+  volume: "31"
+  number: "2"
+  article: "e2117"
+  issn: "2047-7481"
+  doi: "10.1002/smr.2117"
+  index: JCR
+  rank: Q3
+  impact: "1.305"
+  impact_year: 2018
+
+- id: hosni2018tuning
+  type: journal
+  year: 2018
+  title: "On the value of parameter tuning in heterogeneous ensembles effort estimation"
+  authors: ["Hosni, M.", "Idri, A.", "Abran, A.", "Nassif, A. B."]
+  venue: "Soft Computing"
+  volume: "22"
+  number: "18"
+  pages: "5977–6010"
+  issn: "1432-7643"
+  doi: "10.1007/s00500-017-2945-4"
+  index: JCR
+  rank: Q2
+  impact: "2.784"
+  impact_year: 2018
+
+- id: idri2016improved
+  type: journal
+  year: 2016
+  title: "Improved estimation of software development effort using Classical and Fuzzy Analogy ensembles"
+  authors: ["Idri, A.", "Hosni, M.", "Abran, A."]
+  venue: "Applied Soft Computing"
+  volume: "49"
+  pages: "990–1019"
+  issn: "1568-4946"
+  doi: "10.1016/j.asoc.2016.08.012"
+  index: JCR
+  rank: Q1
+  impact: "3.541"
+  impact_year: 2016
+
+- id: idri2016slr
+  type: journal
+  year: 2016
+  title: "Systematic literature review of ensemble effort estimation"
+  authors: ["Idri, A.", "Hosni, M.", "Abran, A."]
+  venue: "Journal of Systems and Software"
+  volume: "118"
+  pages: "151–175"
+  issn: "0164-1212"
+  doi: "10.1016/j.jss.2016.05.016"
+  index: JCR
+  rank: Q1
+  impact: "2.444"
+  impact_year: 2016
+
+# ------------------------------------------------------------- Conferences
+
+- id: zerhouni2026solar
+  type: conference
+  year: 2026
+  title: "Artificial Intelligence and Internet of Things in Solar Energy: A Systematic Literature Review"
+  authors: ["Zerhouni, J.", "El Ouadi, I.", "Hosni, M.", "Bakkas, M."]
+  venue: "International Conference on Mathematics and Intelligent Systems in Industry (MISI 2025)"
+  event: "Safi, Morocco, 9–10 July 2025"
+  series: "Springer Proceedings in Mathematics & Statistics"
+  volume: "534"
+  pages: "301–316"
+  publisher: "Springer"
+  isbn: "978-3-032-17078-1"
+  doi: "10.1007/978-3-032-17079-8_19"
+
+- id: benmansour2026rul
+  type: conference
+  year: 2026
+  title: "Performance Analysis of Machine Learning Models for Remaining Useful Life Prediction Under Different Preprocessing Strategies"
+  authors: ["Benmansour, O.", "Medarhri, I.", "Housni, S.", "Hosni, M."]
+  venue: "International Conference on Mathematics and Intelligent Systems in Industry (MISI 2025)"
+  event: "Safi, Morocco, 9–10 July 2025"
+  series: "Springer Proceedings in Mathematics & Statistics"
+  volume: "534"
+  pages: "47–66"
+  publisher: "Springer"
+  isbn: "978-3-032-17078-1"
+  doi: "10.1007/978-3-032-17079-8_4"
+
+- id: elkinani2026nasdaq
+  type: conference
+  year: 2026
+  title: "Meta-Ensemble Learning for Predicting NASDAQ Stock Movements: An Empirical Study"
+  authors: ["Elkinani, I.", "Hosni, M.", "Medarhri, I.", "Masrour, T."]
+  venue: "International Conference on Mathematics and Intelligent Systems in Industry (MISI 2025)"
+  event: "Safi, Morocco, 9–10 July 2025"
+  series: "Springer Proceedings in Mathematics & Statistics"
+  volume: "534"
+  pages: "219–240"
+  publisher: "Springer"
+  isbn: "978-3-032-17078-1"
+  doi: "10.1007/978-3-032-17079-8_14"
+
+- id: elbaida2025presence
+  type: conference
+  year: 2025
+  title: "Are Presence-Only Machine Learning Models Reliable Enough for Hazard Mapping? Insights from Flood Hazard in the Maghreb"
+  authors: ["El Baida, M.", "Boushaba, F.", "Chourak, M.", "Hosni, M."]
+  venue: "International Conference for Artificial Intelligence: Applications, Innovation and Ethics (AI2E 2025)"
+  event: "Muscat, Oman, 3–5 February 2025"
+  pages: "1–4"
+  publisher: "IEEE"
+  isbn: "979-8-3315-1373-3"
+  doi: "10.1109/AI2E64943.2025.10982848"
+
+- id: zerhouni2025hydrogen
+  type: conference
+  year: 2025
+  title: "Artificial Intelligence in Hydrogen Energy: A Comprehensive Bibliometric Analysis"
+  authors: ["Zerhouni, J.", "Hosni, M.", "Medarhri, I."]
+  venue: "International Conference for Artificial Intelligence: Applications, Innovation and Ethics (AI2E 2025)"
+  event: "Muscat, Oman, 3–5 February 2025"
+  pages: "1–6"
+  publisher: "IEEE"
+  isbn: "979-8-3315-1373-3"
+  doi: "10.1109/AI2E64943.2025.10982927"
+
+- id: medarhri2025diversity
+  type: conference
+  year: 2025
+  title: "Constructing Ensembles: A Diversity-Driven Approach with Correlation and Q-Statistics"
+  authors: ["Medarhri, I.", "Chekira, C.", "Hosni, M.", "Carrillo de Gea, J. M."]
+  venue: "International Conference for Artificial Intelligence: Applications, Innovation and Ethics (AI2E 2025)"
+  event: "Muscat, Oman, 3–5 February 2025"
+  pages: "1–6"
+  publisher: "IEEE"
+  isbn: "979-8-3315-1373-3"
+  doi: "10.1109/AI2E64943.2025.10983592"
+
+- id: menaoui2025knn
+  type: conference
+  year: 2025
+  title: "Assessing Single and Ensemble KNN Methods for Estimating Software Testing Effort"
+  authors: ["Menaoui, R.", "Hosni, M.", "Medarhri, I.", "Carrillo de Gea, J. M."]
+  venue: "International Conference for Artificial Intelligence: Applications, Innovation and Ethics (AI2E 2025)"
+  event: "Muscat, Oman, 3–5 February 2025"
+  pages: "1–6"
+  publisher: "IEEE"
+  isbn: "979-8-3315-1373-3"
+  doi: "10.1109/AI2E64943.2025.10983476"
+
+- id: elbaida2025xgboost
+  type: conference
+  year: 2025
+  title: "Mapping Urban Flood Hazard Using Extreme Gradient Boosting and Random Forest"
+  authors: ["El Baida, M.", "Boushaba, F.", "Chourak, M.", "Hosni, M.", "Sabar, H."]
+  venue: "5th International Conference on Advanced Technologies for Humanity (ICATH 2023)"
+  event: "Rabat, Morocco, 25–26 December 2023"
+  series: "Advances in Science, Technology & Innovation"
+  pages: "3–10"
+  publisher: "Springer"
+  isbn: "978-3-031-74473-0"
+  doi: "10.1007/978-3-031-74474-7_1"
+
+- id: hosni2024svr
+  type: conference
+  year: 2024
+  title: "Comparative Analysis of Single and Ensemble Support Vector Regression Methods for Software Development Effort Estimation"
+  authors: ["Hosni, M."]
+  venue: "16th International Conference on Knowledge Discovery and Information Retrieval (KDIR 2024)"
+  event: "Porto, Portugal, 17–19 November 2024"
+  volume: "1"
+  pages: "509–516"
+  publisher: "SciTePress"
+  isbn: "978-989-758-716-0"
+  doi: "10.5220/0013072300003838"
+  index: CORE
+  rank: C
+
+- id: hosni2024testing
+  type: conference
+  year: 2024
+  title: "Software Testing Effort Estimation Based on Machine Learning Techniques: Single and Ensemble Methods"
+  authors: ["Hosni, M.", "Medarhri, I.", "Carrillo de Gea, J. M."]
+  venue: "16th International Conference on Knowledge Discovery and Information Retrieval (KDIR 2024)"
+  event: "Porto, Portugal, 17–19 November 2024"
+  volume: "1"
+  pages: "517–524"
+  publisher: "SciTePress"
+  isbn: "978-989-758-716-0"
+  doi: "10.5220/0013072400003838"
+  index: CORE
+  rank: C
+
+- id: medarhri2024fraud
+  type: conference
+  year: 2024
+  title: "Reviewing Machine Learning Techniques in Credit Card Fraud Detection"
+  authors: ["Medarhri, I.", "Hosni, M.", "Ettalhaoui, M.", "Belhaj, Z.", "Zine, R."]
+  venue: "16th International Conference on Knowledge Discovery and Information Retrieval (KDIR 2024)"
+  event: "Porto, Portugal, 17–19 November 2024"
+  volume: "1"
+  pages: "179–187"
+  publisher: "SciTePress"
+  isbn: "978-989-758-716-0"
+  doi: "10.5220/0013072500003838"
+  index: CORE
+  rank: C
+
+- id: elbaida2024regression
+  type: conference
+  year: 2024
+  title: "A Systematic Literature Review on Regression Machine Learning for Urban Flood Hazard Mapping"
+  authors: ["El Baida, M.", "Boushaba, F.", "Chourak, M.", "Hosni, M.", "Zahaf, T.", "Sabar, H."]
+  venue: "4th International Conference on Digital Technologies and Applications (ICDTA 2024)"
+  event: "Benguerir, Morocco, 2–3 February 2024"
+  series: "Lecture Notes in Networks and Systems"
+  volume: "1098"
+  pages: "42–51"
+  publisher: "Springer"
+  isbn: "978-3-031-68649-8"
+  doi: "10.1007/978-3-031-68650-4_5"
+
+- id: hosni2024ecg
+  type: conference
+  year: 2024
+  title: "Decision Support System Based on Machine Learning Techniques to Diagnosis Heart Disease Using Four-Lead ECG Recordings"
+  authors: ["Hosni, M.", "Medarhri, I.", "Touiti, S.", "Tazi, A. M.", "Ngote, N."]
+  venue: "11th World Conference on Information Systems and Technologies (WorldCIST 2023)"
+  event: "Pisa, Italy, 4–6 April 2023"
+  series: "Lecture Notes in Networks and Systems"
+  volume: "800"
+  pages: "121–130"
+  publisher: "Springer"
+  isbn: "978-3-031-45644-2"
+  doi: "10.1007/978-3-031-45645-9_11"
+  index: CORE
+  rank: C
+
+- id: hosni2023combiners
+  type: conference
+  year: 2023
+  title: "On the Value of Combiners in Heterogeneous Ensemble Effort Estimation"
+  authors: ["Hosni, M."]
+  venue: "15th International Conference on Knowledge Discovery and Information Retrieval (KDIR 2023)"
+  event: "Rome, Italy, 13–15 November 2023"
+  volume: "1"
+  pages: "153–163"
+  publisher: "SciTePress"
+  isbn: "978-989-758-671-2"
+  doi: "10.5220/0012259300003598"
+  index: CORE
+  rank: C
+
+- id: hosni2023encoding
+  type: conference
+  year: 2023
+  title: "Encoding Techniques for Handling Categorical Data in Machine Learning-Based Software Development Effort Estimation"
+  authors: ["Hosni, M."]
+  venue: "15th International Conference on Knowledge Discovery and Information Retrieval (KDIR 2023)"
+  event: "Rome, Italy, 13–15 November 2023"
+  volume: "1"
+  pages: "460–467"
+  publisher: "SciTePress"
+  isbn: "978-989-758-671-2"
+  doi: "10.5220/0012259400003598"
+  index: CORE
+  rank: C
+
+- id: medarhri2022stock
+  type: conference
+  year: 2022
+  title: "Predicting Stock Market Price Movement using Machine Learning Techniques"
+  authors: ["Medarhri, I.", "Hosni, M.", "Nouisser, N.", "Chakroun, F.", "Najib, K."]
+  venue: "8th International Conference on Optimization and Applications (ICOA 2022)"
+  event: "Sestri Levante, Italy, 6–7 October 2022"
+  pages: "1–5"
+  publisher: "IEEE"
+  isbn: "978-1-6654-7681-2"
+  doi: "10.1109/ICOA55659.2022.9934252"
+
+- id: elouassif2021diversity
+  type: conference
+  year: 2021
+  title: "Investigating Accuracy and Diversity in Heterogeneous Ensembles for Breast Cancer Classification"
+  authors: ["El Ouassif, B.", "Idri, A.", "Hosni, M."]
+  venue: "21st International Conference on Computational Science and Its Applications (ICCSA 2021)"
+  event: "online, 13–16 September 2021"
+  series: "Lecture Notes in Computer Science"
+  volume: "12950"
+  pages: "263–281"
+  publisher: "Springer"
+  isbn: "978-3-030-86959-5"
+  doi: "10.1007/978-3-030-86960-1_19"
+  index: CORE
+  rank: C
+
+- id: abnane2021imputation
+  type: conference
+  year: 2021
+  title: "Heterogeneous ensemble imputation for software development effort estimation"
+  authors: ["Abnane, I.", "Idri, A.", "Hosni, M.", "Abran, A."]
+  venue: "17th International Conference on Predictive Models and Data Analytics in Software Engineering (PROMISE 2021)"
+  event: "online, 19–20 August 2021"
+  pages: "1–10"
+  publisher: "ACM"
+  isbn: "978-1-4503-8680-7"
+  doi: "10.1145/3475960.3475984"
+  index: CORE
+  rank: C
+
+- id: elouassif2021svm
+  type: conference
+  year: 2021
+  title: "Homogeneous ensemble based support vector machine in breast cancer diagnosis"
+  authors: ["El Ouassif, B.", "Idri, A.", "Hosni, M."]
+  venue: "14th International Conference on Health Informatics (HEALTHINF 2021)"
+  event: "online, 11–13 February 2021"
+  pages: "352–360"
+  publisher: "SciTePress"
+  isbn: "978-989-758-490-9"
+  doi: "10.5220/0010230403520360"
+  index: CORE
+  rank: C
+
+- id: benhar2020threshold
+  type: conference
+  year: 2020
+  title: "Impact of threshold values for filter-based univariate feature selection in heart disease classification"
+  authors: ["Benhar, H.", "Idri, A.", "Hosni, M."]
+  venue: "13th International Conference on Health Informatics (HEALTHINF 2020)"
+  event: "Valletta, Malta, 24–26 February 2020"
+  pages: "391–398"
+  publisher: "SciTePress"
+  isbn: "978-989-758-398-8"
+  doi: "10.5220/0008947403910398"
+  index: CORE
+  rank: C
+
+- id: abnane2019knn
+  type: conference
+  year: 2019
+  title: "Analogy Software Effort Estimation Using Ensemble KNN Imputation"
+  authors: ["Abnane, I.", "Hosni, M.", "Idri, A.", "Abran, A."]
+  venue: "45th Euromicro Conference on Software Engineering and Advanced Applications (SEAA 2019)"
+  event: "Kallithea, Greece, 28–30 August 2019"
+  pages: "228–235"
+  publisher: "IEEE"
+  isbn: "978-1-7281-3285-3"
+  doi: "10.1109/SEAA.2019.00044"
+  index: CORE
+  rank: B
+
+- id: hosni2019lung
+  type: conference
+  year: 2019
+  title: "Using ensemble classification methods in lung cancer disease"
+  authors: ["Hosni, M.", "Carrillo de Gea, J. M.", "Idri, A.", "Fernández-Alemán, J. L.", "García-Berná, J. A."]
+  venue: "41st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC 2019)"
+  event: "Berlin, Germany, 23–27 July 2019"
+  pages: "1367–1370"
+  publisher: "IEEE"
+  isbn: "978-1-5386-1311-5"
+  doi: "10.1109/EMBC.2019.8857435"
+  index: CORE
+  rank: C
+
+- id: fernandez2019diabetes
+  type: conference
+  year: 2019
+  title: "Homogeneous and heterogeneous ensemble classification methods in diabetes disease: A review"
+  authors: ["Fernández-Alemán, J. L.", "Carrillo de Gea, J. M.", "Hosni, M.", "Idri, A.", "García-Mateos, G."]
+  venue: "41st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC 2019)"
+  event: "Berlin, Germany, 23–27 July 2019"
+  pages: "3956–3959"
+  publisher: "IEEE"
+  isbn: "978-1-5386-1311-5"
+  doi: "10.1109/EMBC.2019.8856341"
+  index: CORE
+  rank: C
+
+- id: garciaberna2019needle
+  type: conference
+  year: 2019
+  title: "Needle Detection and Quality Enhancement in Ultrasound Images"
+  authors: ["García-Berná, J. A.", "Kim, D. M.", "García-Mateos, G.", "Carrillo de Gea, J. M.", "Fernández-Alemán, J. L.", "Hosni, M.", "Idri, A."]
+  venue: "41st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC 2019)"
+  event: "Berlin, Germany, 23–27 July 2019"
+  note: "Abstract, 1 page"
+  isbn: "978-1-5386-1311-5"
+  index: CORE
+  rank: C
+
+- id: idri2019tuning
+  type: conference
+  year: 2019
+  title: "Impact of parameter tuning on machine learning based breast cancer classification"
+  authors: ["Idri, A.", "Hosni, M.", "Abnane, I.", "Carrillo de Gea, J. M.", "Fernández-Alemán, J. L."]
+  venue: "World Conference on Information Systems and Technologies (WorldCIST 2019)"
+  event: "Galicia, Spain, 16–19 April 2019"
+  series: "Advances in Intelligent Systems and Computing"
+  volume: "932"
+  pages: "115–125"
+  publisher: "Springer"
+  isbn: "978-3-030-16186-6"
+  doi: "10.1007/978-3-030-16187-3_12"
+  index: CORE
+  rank: C
+
+- id: hosni2018feature
+  type: conference
+  year: 2018
+  title: "Software development effort estimation using feature selection techniques"
+  authors: ["Hosni, M.", "Idri, A."]
+  venue: "17th International Conference on New Trends in Intelligent Software Methodologies, Tools and Techniques (SoMeT 2018)"
+  event: "Granada, Spain, 26–28 September 2018"
+  series: "Frontiers in Artificial Intelligence and Applications"
+  volume: "303"
+  pages: "439–452"
+  publisher: "IOS Press"
+  isbn: "978-1-61499-899-0"
+  doi: "10.3233/978-1-61499-900-3-439"
+  index: CORE
+  rank: B
+
+- id: hosni2018improved
+  type: conference
+  year: 2018
+  title: "Improved effort estimation of heterogeneous ensembles using filter feature selection"
+  authors: ["Hosni, M.", "Idri, A.", "Abran, A."]
+  venue: "13th International Conference on Software Technologies (ICSOFT 2018)"
+  event: "Porto, Portugal, 26–28 July 2018"
+  pages: "405–412"
+  publisher: "SciTePress"
+  isbn: "978-989-758-320-9"
+  doi: "10.5220/0006929104050412"
+  index: CORE
+  rank: B
+
+- id: hosni2017investigating
+  type: conference
+  year: 2017
+  title: "Investigating heterogeneous ensembles with filter feature selection for software effort estimation"
+  authors: ["Hosni, M.", "Idri, A.", "Abran, A."]
+  venue: "27th International Workshop on Software Measurement and 12th International Conference on Software Process and Product Measurement (IWSM Mensura 2017)"
+  event: "Gothenburg, Sweden, 25–27 October 2017"
+  pages: "207–220"
+  publisher: "ACM"
+  isbn: "978-1-4503-4853-9"
+  doi: "10.1145/3143434.3143456"
+  index: CORE
+  rank: C
+
+- id: hosni2017subspace
+  type: conference
+  year: 2017
+  title: "Software effort estimation using classical analogy ensembles based on random subspace"
+  authors: ["Hosni, M.", "Idri, A."]
+  venue: "32nd Annual ACM Symposium on Applied Computing (SAC 2017)"
+  event: "Marrakech, Morocco, 4–6 April 2017"
+  pages: "1251–1258"
+  publisher: "ACM"
+  isbn: "978-1-4503-4486-9"
+  doi: "10.1145/3019612.3019784"
+  index: CORE
+  rank: B
+
+- id: hosni2016heterogeneous
+  type: conference
+  year: 2016
+  title: "Heterogeneous Ensembles for Software Development Effort Estimation"
+  authors: ["Hosni, M.", "Idri, A.", "Nassif, A. B.", "Abran, A."]
+  venue: "3rd International Conference on Soft Computing and Machine Intelligence (ISCMI 2016)"
+  event: "Dubai, United Arab Emirates, 23–25 November 2016"
+  pages: "174–178"
+  publisher: "IEEE"
+  isbn: "978-1-5090-3696-7"
+  doi: "10.1109/ISCMI.2016.15"
+
+- id: idri2016mapping
+  type: conference
+  year: 2016
+  title: "Systematic mapping study of ensemble effort estimation"
+  authors: ["Idri, A.", "Hosni, M.", "Abran, A."]
+  venue: "11th International Conference on Evaluation of Novel Software Approaches to Software Engineering (ENASE 2016)"
+  event: "Rome, Italy, 27–28 April 2016"
+  pages: "132–139"
+  publisher: "SciTePress"
+  isbn: "978-989-758-189-2"
+  doi: "10.5220/0005822701320139"
+  index: CORE
+  rank: B

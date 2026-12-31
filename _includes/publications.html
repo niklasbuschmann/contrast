@@ -1,0 +1,25 @@
+{%- assign lang = page.lang | default: "en" -%}{%- assign t = site.data.text[lang] -%}
+{%- assign years = site.data.publications | group_by: "year" | sort: "name" | reverse -%}
+{% include ranks.html %}
+<form class="filters" hidden>
+<label class="grow">{{ t.search }} <input type="search" name="q" placeholder="{{ t.placeholder }}" autocomplete="off"></label>
+<label>{{ t.type }} <select name="type"><option value="">{{ t.all_types }}</option><option value="journal">{{ t.journal }}</option><option value="conference">{{ t.conference }}</option></select></label>
+<label>{{ t.year }} <select name="year"><option value="">{{ t.all_years }}</option>{% for y in years %}<option>{{ y.name }}</option>{% endfor %}</select></label>
+</form>
+<p class="fine" id="count" role="status">{{ site.data.publications.size }} {{ t.publications }}</p>
+{% for y in years %}
+<section class="year">
+<h2>{{ y.name }}</h2>
+<ul class="pubs">
+{%- for p in y.items %}{% include publication.html p=p %}{% endfor -%}
+</ul>
+</section>
+{% endfor %}
+<dialog id="cite-box" aria-labelledby="cite-title">
+<h2 id="cite-title">{{ t.cite }}</h2>
+<pre id="cite-text" tabindex="0"></pre>
+<p><button type="button" id="cite-copy">{{ t.copy }}</button> <button type="button" id="cite-close">{{ t.close }}</button></p>
+</dialog>
+<script type="application/json" id="pub-data">{{ site.data.publications | jsonify | replace: "</", "<\/" }}</script>
+<script type="application/json" id="pub-words">{{ t | jsonify | replace: "</", "<\/" }}</script>
+<script src="{{ '/assets/js/publications.js' | relative_url }}" defer></script>

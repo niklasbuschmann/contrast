@@ -1,0 +1,12 @@
+{%- assign lang = page.lang | default: "en" -%}{%- assign t = site.data.text[lang] -%}
+<ul class="list">
+{%- if include.list == "projects" -%}
+{%- for p in site.data.students.projects %}
+<li>{{ p.number }} {{ p[lang] }}.</li>
+{%- endfor -%}
+{%- else -%}
+{%- for s in site.data.students[include.list] %}
+<li><strong lang="en">{{ s.topic }}</strong>. {{ s.school }}, {% if s.defended %}{% assign when = s.defended | date: "%B %Y" %}{{ t.defended }} {% include french.html text=when %}{% else %}{{ t.since }} {{ s.since }}{% endif %}.{% if s.cosupervised %} {{ t.cosupervised }}{% endif %}</li>
+{%- endfor -%}
+{%- endif %}
+</ul>

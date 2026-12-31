@@ -1,0 +1,104 @@
+# Words used by the layout in both languages
+en:
+  skip: "Skip to content"
+  contact: "Contact"
+  profiles: "Profiles"
+  switch: "Français"
+  journal: "Journal"
+  conference: "Conference"
+  impact: "Impact factor"
+  cite: "Cite"
+  search: "Search"
+  placeholder: "Title, author or venue"
+  type: "Type"
+  all_types: "All types"
+  year: "Year"
+  all_years: "All years"
+  publications: "publications"
+  of: "of"
+  none: "No publications match. Try fewer words or another year."
+  cite_title: "Citation (APA style)"
+  copy: "Copy"
+  copied: "Copied"
+  by_hand: "Press Ctrl+C or ⌘C"
+  close: "Close"
+  citations: "Citations"
+  h_index: "h-index"
+  i10_index: "i10-index"
+  jcr_papers: "JCR journal papers"
+  core_papers: "CORE conference papers"
+  other_papers: "Other publications"
+  in_journals: "in journals"
+  at_conferences: "at conferences"
+  since: "since"
+  defended: "defended in"
+  cosupervised: "Co-supervised."
+fr:
+  skip: "Aller au contenu"
+  contact: "Contact"
+  profiles: "Profils"
+  switch: "English"
+  journal: "Revue"
+  conference: "Conférence"
+  impact: "Facteur d’impact"
+  cite: "Citer"
+  search: "Rechercher"
+  placeholder: "Titre, auteur ou revue"
+  type: "Type"
+  all_types: "Tous les types"
+  year: "Année"
+  all_years: "Toutes les années"
+  publications: "publications"
+  of: "sur"
+  none: "Aucune publication trouvée. Essayez moins de mots ou une autre année."
+  cite_title: "Citation (style APA)"
+  copy: "Copier"
+  copied: "Copié"
+  by_hand: "Appuyez sur Ctrl+C ou ⌘C"
+  close: "Fermer"
+  citations: "Citations"
+  h_index: "Indice h"
+  i10_index: "Indice i10"
+  jcr_papers: "Articles de revue JCR"
+  core_papers: "Communications CORE"
+  other_papers: "Autres publications"
+  in_journals: "en revue"
+  at_conferences: "en conférence"
+  since: "depuis"
+  defended: "soutenue en"
+  cosupervised: "Co-encadrement."
+
+# Dates and places of conferences are written in English in publications.yml
+# and translated with this list on the French pages.
+to_french:
+  - [January, janvier]
+  - [February, février]
+  - [March, mars]
+  - [April, avril]
+  - [May, mai]
+  - [June, juin]
+  - [July, juillet]
+  - [August, août]
+  - [September, septembre]
+  - [October, octobre]
+  - [November, novembre]
+  - [December, décembre]
+  - [online, en ligne]
+  - [Morocco, Maroc]
+  - [Spain, Espagne]
+  - [Italy, Italie]
+  - [Germany, Allemagne]
+  - [Greece, Grèce]
+  - [Malta, Malte]
+  - [Sweden, Suède]
+  - [United Arab Emirates, Émirats arabes unis]
+  - [Egypt, Égypte]
+  - [Turkey, Turquie]
+  - [United Kingdom, Royaume-Uni]
+  - [Muscat, Mascate]
+  - [Pisa, Pise]
+  - [Valletta, La Valette]
+  - [Galicia, Galice]
+  - [Granada, Grenade]
+  - [Gothenburg, Göteborg]
+  - [Dubai, Dubaï]

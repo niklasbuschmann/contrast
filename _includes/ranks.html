@@ -1,0 +1,19 @@
+{%- comment -%} Big totals with the details above: JCR journals by quartile, CORE conferences by rank, and all other publications {%- endcomment -%}
+{%- assign lang = page.lang | default: "en" -%}{%- assign t = site.data.text[lang] -%}
+{%- assign jcr = site.data.publications | where: "index", "JCR" -%}{%- assign core = site.data.publications | where: "index", "CORE" -%}
+{%- assign qs = "Q1,Q2,Q3,Q4" | split: "," -%}{%- assign cs = "A*,A,B,C" | split: "," -%}
+<dl class="ranks">
+<div><dt>{{ t.jcr_papers }}</dt><dd class="total">{{ jcr.size }}</dd><dd class="split">
+{%- for q in qs -%}{%- assign n = jcr | where: "rank", q -%}{%- if n.size > 0 -%}<span><b>{{ n.size }}</b> {{ q }}</span> {% endif -%}{%- endfor -%}
+</dd></div>
+<div><dt>{{ t.core_papers }}</dt><dd class="total">{{ core.size }}</dd><dd class="split">
+{%- for c in cs -%}{%- assign n = core | where: "rank", c -%}{%- if n.size > 0 -%}<span><b>{{ n.size }}</b> {{ c }}</span> {% endif -%}{%- endfor -%}
+</dd></div>
+{%- assign pubs = site.data.publications -%}{%- assign js = pubs | where: "type", "journal" -%}{%- assign confs = pubs | where: "type", "conference" -%}
+{%- assign oj = js.size | minus: jcr.size -%}{%- assign oc = confs.size | minus: core.size -%}{%- assign other = oj | plus: oc -%}
+{%- if other > 0 %}
+<div><dt>{{ t.other_papers }}</dt><dd class="total">{{ other }}</dd><dd class="split">
+{%- if oj > 0 -%}<span><b>{{ oj }}</b> {{ t.in_journals }}</span> {% endif -%}{%- if oc > 0 -%}<span><b>{{ oc }}</b> {{ t.at_conferences }}</span>{%- endif -%}
+</dd></div>
+{%- endif %}
+</dl>
