@@ -6,7 +6,9 @@ title:
  
  ![my profile image](assets/sunset_ding.jpg){: width="50%"}{: style="float: left; margin-right: 3em;"} 
 
-I am a Senior Lecturer (Associate Professor) in the School of Computing Science at the University of Glasgow, UK. Before I moved to Glasgow the end of 2021, I was an Associate Professor at Fudan University, Shanghai, China. I received my Ph.D. at the University of California, Irvine, USA. in 2010. At Glasgow, I lead the <a href="https://xianghuading.github.io/Care-Computing-Group"> Care Computing Group (CCG)</a>, conducting HCI research in health and care, a challenging and sensitive domain. I am fascinated with system thinking as a more holistic approach to seeing and addressing the messes, not merely problems. As Russell Ackoff wrote, we are dealing with messes, "dynamic situations that consist of complex systems of changing problems that interact with each other", so the best way we can do is not to solve the problem but to dissolve it, "to redesign the entity that has it or its environment so as to eliminate the problem".
+I am a Senior Lecturer (Associate Professor) in the School of Computing Science at the University of Glasgow, UK. Before I moved to Glasgow the end of 2021, I was an Associate Professor at Fudan University, Shanghai, China. I received my Ph.D. at the University of California, Irvine, USA. in 2010. At Glasgow, I lead the <a href="https://xianghuading.github.io/Care-Computing-Group"> Care Computing Group (CCG)</a>, conducting HCI research in health and care, a challenging and sensitive domain. 
+
+I am fascinated with systems thinking as a more holistic approach to seeing and addressing the messes, not merely problems. As Russell Ackoff wrote, we are dealing with messes, "dynamic situations that consist of complex systems of changing problems that interact with each other", so the best way we can do is not to solve the problem but to dissolve it, "to redesign the entity that has it or its environment so as to eliminate the problem".
 
 A video of some work we do in our group:
 
